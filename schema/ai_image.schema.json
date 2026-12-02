@@ -1,0 +1,41 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "尘画 · AI 图像记录 frontmatter",
+  "description": "一张 AI 生成图像的记录。只描述生成图，不得用于历史照片、绘画或馆藏记录。",
+  "type": "object",
+  "required": [
+    "id", "kind", "series", "title_zh", "title_en", "year", "created",
+    "image", "alt_zh", "alt_en", "model", "model_version", "dimensions",
+    "license", "rights_status", "prompt_zh", "prompt_en",
+    "negative_zh", "negative_en", "seed", "steps", "sampler", "recipe",
+    "disclosure_zh", "disclosure_en"
+  ],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+    "kind": {"const": "image"},
+    "series": {"type": "string"},
+    "title_zh": {"type": "string", "minLength": 1},
+    "title_en": {"type": "string", "minLength": 1},
+    "year": {"type": "integer", "minimum": 2022},
+    "created": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "image": {"type": "string", "pattern": "^/assets/img/.+\\.jpg$"},
+    "alt_zh": {"type": "string", "minLength": 1},
+    "alt_en": {"type": "string", "minLength": 1},
+    "model": {"type": "string", "minLength": 1},
+    "model_version": {"type": "string", "minLength": 1},
+    "dimensions": {"type": "string", "pattern": "^\\d+ × \\d+$"},
+    "license": {"type": "string", "minLength": 1},
+    "rights_status": {"type": "string", "minLength": 1},
+    "prompt_zh": {"type": "string", "minLength": 1},
+    "prompt_en": {"type": "string", "minLength": 1},
+    "negative_zh": {"type": "string"},
+    "negative_en": {"type": "string"},
+    "seed": {"type": "string"},
+    "steps": {"type": "string"},
+    "sampler": {"type": "string"},
+    "recipe": {"type": "string"},
+    "disclosure_zh": {"type": "string", "minLength": 1},
+    "disclosure_en": {"type": "string", "minLength": 1}
+  },
+  "additionalProperties": true
+}

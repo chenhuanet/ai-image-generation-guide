@@ -1,0 +1,32 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "尘画 · AI 图像配方 frontmatter",
+  "description": "一份可公开的 AI 生成配方；必须披露模型、提示词、尺寸、许可与可复现等级。",
+  "type": "object",
+  "required": [
+    "id", "kind", "image_id", "title_zh", "title_en", "model", "model_version",
+    "prompt_zh", "prompt_en", "negative_zh", "negative_en", "size",
+    "seed", "steps", "sampler", "license", "created", "reproducibility"
+  ],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+    "kind": {"const": "recipe"},
+    "image_id": {"type": "string"},
+    "title_zh": {"type": "string", "minLength": 1},
+    "title_en": {"type": "string", "minLength": 1},
+    "model": {"type": "string", "minLength": 1},
+    "model_version": {"type": "string", "minLength": 1},
+    "prompt_zh": {"type": "string", "minLength": 1},
+    "prompt_en": {"type": "string", "minLength": 1},
+    "negative_zh": {"type": "string"},
+    "negative_en": {"type": "string"},
+    "size": {"type": "string", "pattern": "^\\d+ × \\d+$"},
+    "seed": {"type": "string"},
+    "steps": {"type": "string"},
+    "sampler": {"type": "string"},
+    "license": {"type": "string", "minLength": 1},
+    "created": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "reproducibility": {"type": "string", "minLength": 1}
+  },
+  "additionalProperties": true
+}
