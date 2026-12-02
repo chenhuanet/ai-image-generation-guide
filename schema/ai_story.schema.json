@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ai_story",
+  "type": "object",
+  "required": [
+    "id",
+    "kind",
+    "title_zh",
+    "title_en"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "kind": {
+      "type": "story"
+    },
+    "title_zh": {
+      "type": "string"
+    },
+    "title_en": {
+      "type": "string"
+    },
+    "dek_zh": {
+      "type": "string"
+    },
+    "dek_en": {
+      "type": "string"
+    },
+    "year": {
+      "type": "integer"
+    },
+    "created": {
+      "type": "string"
+    },
+    "license": {
+      "type": "string"
+    }
+  }
+}

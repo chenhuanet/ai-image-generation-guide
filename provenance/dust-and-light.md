@@ -1,7 +1,14 @@
 ---
 id: dust-and-light
 kind: provenance
+title_zh: 「尘与光」生成记录
+title_en: Dust and Light · Provenance
+dek_zh: 首批六张生成图的字节数、SHA-256、模型版本与“部分可复现”边界。
+dek_en: Byte sizes, SHA-256, model version and the limits of partial reproducibility for the first six images.
 series: dust-and-light
+year: 2026
+created: '2026-12-02'
+license: CC BY-NC 4.0
 date: 2026-12-02
 model: Seedream
 model_version: 2026-12 接口版本
