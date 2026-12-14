@@ -8,6 +8,10 @@ dek_en: 'Tone drifted, style word ineffective, plastic look, oversharpening: sty
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/faults-style-texture.jpg
+image_alt_zh: 'File:Orange texture made of a fishing net on a wooden board'
+image_credit_zh: 'Basile Morin · CC BY-SA 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/4/46/Orange_texture_made_of_a_fishing_net_on_a_wooden_board_at_golden_hour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

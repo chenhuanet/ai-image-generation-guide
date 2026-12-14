@@ -8,6 +8,10 @@ dek_en: 'The second stage of a two-stage model: base composes, refiner adds deta
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-refiner.jpg
+image_alt_zh: 'File:Elegance, refinement and conspicuous wealth - geograph.'
+image_credit_zh: 'Neil Owen · CC BY-SA 2.0'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Elegance%2C_refinement_and_conspicuous_wealth_-_geograph.org.uk_-_7896082.jpg/1280px-Elegance%2C_refinement_and_conspicuous_wealth_-_geograph.org.uk_-_7896082.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

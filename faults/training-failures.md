@@ -8,6 +8,10 @@ dek_en: 'A trained LoRA that does not work: diagnosing and fixing overfitting, u
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/faults-training-failures.jpg
+image_alt_zh: 'File:Concept of machine learning.png'
+image_credit_zh: 'Ultrabem · CC BY-SA 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/c/c0/Concept_of_machine_learning.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

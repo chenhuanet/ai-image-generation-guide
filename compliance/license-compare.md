@@ -8,6 +8,10 @@ dek_en: 'Licence types and commercial boundaries of mainstream models/platforms:
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/compliance-license-compare.jpg
+image_alt_zh: 'File:Creative commons license spectrum spanish.svg'
+image_credit_zh: 'Vmezek · CC BY-SA 4.0'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Creative_commons_license_spectrum_spanish.svg/1280px-Creative_commons_license_spectrum_spanish.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

@@ -8,6 +8,10 @@ dek_en: 'Popular domestic bundles: unzip and run, built-in Chinese UI and common
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/tools-qiuye-bundles.jpg
+image_alt_zh: 'File:Mach Package Manager Logo.png'
+image_credit_zh: 'Deavmi · CC BY-SA 4.0'
+image_source: https://upload.wikimedia.org/wikipedia/commons/b/bd/Mach_Package_Manager_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 commercial_ok: true
 ---
 

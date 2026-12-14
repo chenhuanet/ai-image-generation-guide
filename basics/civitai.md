@@ -9,9 +9,9 @@ date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/basics-civitai.jpg
-image_alt_zh: "File:Civitai logo 2026.svg"
-image_credit_zh: Civitai · Public domain
-image_source: "https://upload.wikimedia.org/wikipedia/commons/b/b2/Civitai_logo_2026.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+image_alt_zh: 'File:No AI art white.png'
+image_credit_zh: 'Lol1VNIO; edited by ElectroTiel · Public domain'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/No_AI_art_white.png/1280px-No_AI_art_white.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

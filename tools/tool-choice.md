@@ -8,6 +8,9 @@ dek_en: 'Pick tools by control needs: ComfyUI for pipeline freedom, forms/web fo
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/diagrams/ai-tools-tool-choice.svg
+image_alt_zh: '工具选型'
+image_credit_zh: '尘画自制示意图'
 commercial_ok: true
 ---
 

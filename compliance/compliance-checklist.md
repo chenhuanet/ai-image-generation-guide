@@ -8,6 +8,10 @@ dek_en: Compliance self-check items for self-media/e-commerce/overseas/game scen
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/compliance-compliance-checklist.jpg
+image_alt_zh: 'File:Checklist icon.png'
+image_credit_zh: 'Halfwitty · CC BY-SA 4.0'
+image_source: https://upload.wikimedia.org/wikipedia/commons/c/c8/Checklist_icon.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 commercial_ok: true
 ---
 

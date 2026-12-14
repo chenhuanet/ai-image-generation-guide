@@ -8,6 +8,10 @@ dek_en: 'How to pick GPU, RAM and CPU: VRAM is the first constraint, architectur
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/deploy-hardware-choice.jpg
+image_alt_zh: 'File:Ethernet NIC 100Mbit PCI.jpg'
+image_credit_zh: 'afrank99 · CC BY-SA 2.0'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Ethernet_NIC_100Mbit_PCI.jpg/1280px-Ethernet_NIC_100Mbit_PCI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

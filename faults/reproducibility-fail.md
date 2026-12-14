@@ -8,6 +8,9 @@ dek_en: 'Same parameters, different results: a排查 order over seed, parameters
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/diagrams/ai-faults-reproducibility-fail.svg
+image_alt_zh: '复现失败原因'
+image_credit_zh: '尘画自制示意图'
 commercial_ok: true
 ---
 

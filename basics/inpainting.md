@@ -9,9 +9,9 @@ date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/basics-inpainting.jpg
-image_alt_zh: "File:Inpainting in Comfyui - Inpainting models.webm"
-image_credit_zh: Wolf Dynamics World - WDW · CC BY 3.0
-image_source: "https://upload.wikimedia.org/wikipedia/commons/4/40/Inpainting_in_Comfyui_-_Inpainting_models.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+image_alt_zh: 'File:Inpainting in Comfyui - Inpainting models.webm'
+image_credit_zh: 'Wolf Dynamics World - WDW · CC BY 3.0'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Inpainting_in_Comfyui_-_Inpainting_models.webm/1280px-Inpainting_in_Comfyui_-_Inpainting_models.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo
 commercial_ok: true
 ---
 
@@ -44,7 +44,7 @@ inpainting、局部重绘、局部修复；ComfyUI 用 SetLatentNoiseMask / 遮�
 Inpainting repaints only the masked region of an image and leaves the rest unchanged. Common uses: fixing flaws (extra hands, text), replacing elements (clothes, background), extending the frame (with outpainting).
 
 ### Mechanism
-Flow: original image + mask → denoise the masked region by the prompt, keep the unmasked area. Two implementation paths: "masked latent" (fix latents outside the mask) and "inpainting-specific models" (trained with masked samples, e.g. SD2-inpainting, SDXL-inpainting). Dedicated models are steadier; general models with masks also work.
+Flow: 'original image + mask → denoise the masked region by the prompt, keep the unmasked area. Two implementation paths: "masked latent" (fix latents outside the mask) and "inpainting-specific models" (trained with masked samples, e.g. SD2-inpainting, SDXL-inpainting). Dedicated models are steadier; general models with masks also work.'
 
 ### Key parameters
 - Mask: defines the repaint area; feathered edges blend seams;

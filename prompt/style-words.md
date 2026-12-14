@@ -8,6 +8,10 @@ dek_en: 'How to use style words effectively: recognisable style words, medium wo
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/prompt-style-words.jpg
+image_alt_zh: 'File:Guiteau cartoon2.jpg'
+image_credit_zh: 'Published by Keppler &amp; Schwarzmann,  · Public domain'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/7/70/Guiteau_cartoon2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

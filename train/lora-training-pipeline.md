@@ -8,6 +8,10 @@ dek_en: 'A five-step chain from data to deployment: prepare, caption, train, val
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/train-lora-training-pipeline.jpg
+image_alt_zh: 'File:R-1830 engine on C-47 at factory 1942.jpg'
+image_credit_zh: 'Alfred T. Palmer · Public domain'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/R-1830_engine_on_C-47_at_factory_1942.jpg/1280px-R-1830_engine_on_C-47_at_factory_1942.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

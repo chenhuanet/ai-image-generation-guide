@@ -8,6 +8,10 @@ dek_en: Match your hardware to models, set up the environment, and generate the 
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/learn-local-deployment.jpg
+image_alt_zh: 'File:JR-Kyushu-Bus 334-2944Y.jpg'
+image_credit_zh: 'Kitakyushuhamojiko · CC BY-SA 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/5/53/JR-Kyushu-Bus_334-2944Y.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

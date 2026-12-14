@@ -8,6 +8,10 @@ dek_en: 'A form-based generation UI: A1111 has the largest ecosystem, Forge is i
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/tools-a1111-forge.jpg
+image_alt_zh: 'File:Interface application heypster-gif (iPhone).jpg'
+image_credit_zh: 'Nikopol-h · CC0'
+image_source: https://upload.wikimedia.org/wikipedia/commons/b/bf/Interface_application_heypster-gif_%28iPhone%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 commercial_ok: true
 ---
 

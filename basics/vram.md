@@ -8,6 +8,10 @@ dek_en: The hard constraint on "which model and resolution can run"; insufficien
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-vram.jpg
+image_alt_zh: 'File:Vector-06c-video-memory.svg'
+image_credit_zh: 'Viacheslav Slavinsky · Public domain'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Vector-06c-video-memory.svg/1280px-Vector-06c-video-memory.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

@@ -8,6 +8,10 @@ dek_en: 'From dataset to image: understand the full chain of teaching a model so
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/learn-lora-training.jpg
+image_alt_zh: 'File:Feature Learning Diagram.png'
+image_credit_zh: 'Fgpacini · CC BY-SA 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/0/0b/Feature_Learning_Diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

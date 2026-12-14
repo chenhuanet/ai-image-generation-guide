@@ -8,6 +8,10 @@ dek_en: 'Read the node graph: from model loading to sampling output, know what e
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/learn-comfyui-workflow.jpg
+image_alt_zh: '信号流图工作流'
+image_credit_zh: 'Pierre5018 · CC BY-SA 4.0'
+image_source: https://upload.wikimedia.org/wikipedia/commons/a/aa/Signal_flow_graph_with_two_interlocking_loops-step02a.svg
 commercial_ok: true
 ---
 

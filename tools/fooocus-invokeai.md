@@ -8,6 +8,10 @@ dek_en: 'Two "simplified-route" tools: Fooocus for one-click good images (MJ-sty
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/tools-fooocus-invokeai.jpg
+image_alt_zh: 'File:Diffusor tool to categorizes files on Commons via AI su'
+image_credit_zh: 'Diffusor dev; creators of the Drone vide · CC BY 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/3/31/Diffusor_tool_to_categorizes_files_on_Commons_via_AI_suggestions.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 
@@ -43,16 +47,16 @@ Fooocus (by lllyasviel): hides SD parameters, "type a prompt, get a good image",
 Both Windows / macOS / Linux (Python); Fooocus has bundles; InvokeAI has an official installer.
 
 ### Hardware bar
-Fooocus: mainly SDXL, about 8GB VRAM (built-in optimisations); InvokeAI: comparable to A1111, SDXL about 8GB.
+Fooocus: 'mainly SDXL, about 8GB VRAM (built-in optimisations); InvokeAI: comparable to A1111, SDXL about 8GB.'
 
 ### Model support
-Fooocus: built-in SDXL/Flux presets (auto-selects model and parameters), limited custom-model support. InvokeAI: SD1.5/SDXL/Flux support, built-in model manager.
+Fooocus: 'built-in SDXL/Flux presets (auto-selects model and parameters), limited custom-model support. InvokeAI: SD1.5/SDXL/Flux support, built-in model manager.'
 
 ### Workflow capability
-Fooocus: weak (no nodes, parameters automatic); InvokeAI: medium (strong canvas editing, limited nodes).
+Fooocus: 'weak (no nodes, parameters automatic); InvokeAI: medium (strong canvas editing, limited nodes).'
 
 ### Getting started
-Fooocus: install → type prompt → generate (zero parameter learning). InvokeAI: install → import models → edit with the canvas.
+Fooocus: 'install → type prompt → generate (zero parameter learning). InvokeAI: install → import models → edit with the canvas.'
 
 ### Sources
 - github.com/lllyasviel/Fooocus; invoke.ai official docs.

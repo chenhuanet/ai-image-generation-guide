@@ -8,6 +8,9 @@ dek_en: 'The runtime foundation of image models: PyTorch is the framework, CUDA 
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/diagrams/ai-basics-torch-cuda.svg
+image_alt_zh: 'GPU 计算栈'
+image_credit_zh: '尘画自制示意图'
 commercial_ok: true
 ---
 

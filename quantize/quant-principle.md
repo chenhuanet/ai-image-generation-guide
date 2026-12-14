@@ -8,6 +8,10 @@ dek_en: 'Why compressing weights from 16 to 8/4 bits still works: redundancy, di
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/quantize-quant-principle.jpg
+image_alt_zh: 'File:Precision-Recall tradeoff.png'
+image_credit_zh: 'Pouria · CC BY-SA 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/1/11/Precision-Recall_tradeoff.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

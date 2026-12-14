@@ -8,6 +8,14 @@ dek_en: 'Domestically developed/hosted image models: Chinese-semantics and local
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/models-domestic-models.jpg
+image_alt_zh: 'File:Blonde girl ai-art.jpg'
+image_credit_zh: 'AI-software algorithm · Public domain'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/e/e3/Blonde_girl_ai-art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
+image2: /assets/img/models-domestic-models-2.jpg
+image2_alt_zh: 'File:DJI Headquarters Tower (cropped).jpg'
+image2_credit_zh: '花浅葱 · CC0'
+image2_source: 'https://upload.wikimedia.org/wikipedia/commons/3/33/DJI_Headquarters_Tower_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

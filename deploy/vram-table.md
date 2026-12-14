@@ -8,6 +8,10 @@ dek_en: What each VRAM tier can run — models, resolutions, batches; check this
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/deploy-vram-table.jpg
+image_alt_zh: 'File:GDDR5X 1080ti.jpg'
+image_credit_zh: 'Fritzchens Fritz Crop by Geni · CC0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/1/1b/GDDR5X_1080ti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

@@ -8,6 +8,10 @@ dek_en: The ControlNet constraint knob; too high makes the image "glue" to the m
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-control-weight.jpg
+image_alt_zh: 'File:Adipose tissue retains an epigenetic memory of obesity '
+image_credit_zh: 'Laura C. Hinte, Daniel Castellano-Castil · CC BY 4.0'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Adipose_tissue_retains_an_epigenetic_memory_of_obesity_after_weight_loss.pdf/page1-960px-Adipose_tissue_retains_an_epigenetic_memory_of_obesity_after_weight_loss.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

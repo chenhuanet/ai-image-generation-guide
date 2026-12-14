@@ -9,6 +9,10 @@ dek_en: 'kohya_ss, ai-toolkit, OneTrainer, online training: positioning, support
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/train-training-tools.jpg
+image_alt_zh: 'File:Software Ideas Modeler.png'
+image_credit_zh: 'Dusan Rodina · CC BY-SA 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/1/13/Software_Ideas_Modeler.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

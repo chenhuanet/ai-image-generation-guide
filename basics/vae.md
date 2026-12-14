@@ -9,9 +9,9 @@ date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/basics-vae.jpg
-image_alt_zh: "File:Reparameterized Variational Autoencoder uk.jpg"
-image_credit_zh: "File:Reparameterized Variational Autoenc · CC BY-SA 4.0"
-image_source: "https://upload.wikimedia.org/wikipedia/commons/b/be/Reparameterized_Variational_Autoencoder_uk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+image_alt_zh: 'File:Reparameterized Variational Autoencoder uk.jpg'
+image_credit_zh: 'File:Reparameterized Variational Autoenc · CC BY-SA 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/b/be/Reparameterized_Variational_Autoencoder_uk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

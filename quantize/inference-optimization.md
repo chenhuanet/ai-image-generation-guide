@@ -8,6 +8,12 @@ dek_en: 'Speed-ups beyond quantisation: attention optimisation, torch.compile, c
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/quantize-inference-optimization.jpg
+image_alt_zh: 'File:Forest Optimization Algorithm Flowchart.jpg'
+image_credit_zh: 'Manizheh Ghaemi
+
+Mohammad-Reza Feizi-Der · CC BY-SA 4.0'
+image_source: https://upload.wikimedia.org/wikipedia/commons/5/57/Forest_Optimization_Algorithm_Flowchart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 commercial_ok: true
 ---
 

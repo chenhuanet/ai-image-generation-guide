@@ -8,6 +8,10 @@ dek_en: 'Python, CUDA, PyTorch, dependency conflicts: the three big traps of loc
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/deploy-environment-setup.jpg
+image_alt_zh: 'File:RUR-PLE-Python Learning Environment.png'
+image_credit_zh: 'Wikimedia Commons'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/9/9b/RUR-PLE-Python_Learning_Environment.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

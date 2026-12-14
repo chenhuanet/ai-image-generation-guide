@@ -8,6 +8,10 @@ dek_en: Teaches the model "a new word maps to a new concept"; the product is a t
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-textual-inversion.jpg
+image_alt_zh: 'File:On inversion of the uterus - with eleven cases successf'
+image_credit_zh: 'Aveling, J. H. (James Hobson), 1828-1892 · Public domain'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/On_inversion_of_the_uterus_-_with_eleven_cases_successfully_treated_by_the_sigmoid_repositor_-_a_postgraduate_lecture_delivered_at_the_Chelsea_Hospital_for_Women_%28IA_b21511664%29.pdf/page1-500px-thumbnail.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

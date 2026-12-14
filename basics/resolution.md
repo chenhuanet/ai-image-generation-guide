@@ -9,9 +9,9 @@ date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/basics-resolution.jpg
-image_alt_zh: "File:Resolution test.jpg"
-image_credit_zh: No machine-readable author provided. The · CC BY-SA 3.0
-image_source: "https://upload.wikimedia.org/wikipedia/commons/3/32/Resolution_test.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+image_alt_zh: 'File:Resolution test.jpg'
+image_credit_zh: 'No machine-readable author provided. The · CC BY-SA 3.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/3/32/Resolution_test.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

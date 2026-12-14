@@ -8,6 +8,10 @@ dek_en: Chain input→model→conditioning→sampling→output into a reusable g
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-workflow.jpg
+image_alt_zh: 'File:Tct template workflow diagram v2.png'
+image_credit_zh: 'Jmorgan (WMF) · CC BY-SA 3.0'
+image_source: https://upload.wikimedia.org/wikipedia/commons/c/cd/Tct_template_workflow_diagram_v2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 commercial_ok: true
 ---
 

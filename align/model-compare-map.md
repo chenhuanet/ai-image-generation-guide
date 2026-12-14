@@ -8,6 +8,9 @@ dek_en: 'A capability matrix of mainstream model families: text, structure, Chin
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/diagrams/ai-align-model-compare-map.svg
+image_alt_zh: '模型能力矩阵'
+image_credit_zh: '尘画自制示意图'
 commercial_ok: true
 ---
 

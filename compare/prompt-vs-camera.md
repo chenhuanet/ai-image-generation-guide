@@ -9,6 +9,9 @@ dek_en: Photographic terms make prompts more controllable in light and space; th
 date: '2026-12-02'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/diagrams/ai-compare-prompt-vs-camera.svg
+image_alt_zh: '提示词 vs 相机'
+image_credit_zh: '尘画自制示意图'
 commercial_ok: true
 ---
 

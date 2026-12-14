@@ -8,6 +8,9 @@ dek_en: Explicit/implicit labeling duties and scenario requirements of China's A
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/diagrams/ai-compliance-labeling-rules.svg
+image_alt_zh: '标识义务'
+image_credit_zh: '尘画自制示意图'
 commercial_ok: true
 ---
 

@@ -8,6 +8,10 @@ dek_en: 'Letting agents operate ComfyUI directly via MCP/CLI: connect local or c
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/agent-comfyui-mcp.jpg
+image_alt_zh: 'File:Autonomous Mobile Robot AMR.png'
+image_credit_zh: 'Rlistmedia · CC BY 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/8/8e/Autonomous_Mobile_Robot_AMR.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

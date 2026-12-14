@@ -8,6 +8,14 @@ dek_en: 'Black Forest Labs DiT-family models: dev/schnell/pro variants, strong t
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/models-flux-family.jpg
+image_alt_zh: 'File:Scenic Forest Valley in the Late Afternoon (FLUX.1).jpg'
+image_credit_zh: 'VulcanSphere · Public domain'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/e/ed/Scenic_Forest_Valley_in_the_Late_Afternoon_%28FLUX.1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
+image2: /assets/img/models-flux-family-2.jpg
+image2_alt_zh: 'File:Mistral AI representation (FLUX Pro) (cropped).webp'
+image2_credit_zh: 'VulcanSphere · Public domain'
+image2_source: 'https://upload.wikimedia.org/wikipedia/commons/0/07/Mistral_AI_representation_%28FLUX_Pro%29_%28cropped%29.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

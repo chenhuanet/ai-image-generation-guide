@@ -8,6 +8,13 @@ dek_en: 'From DDPM to DiT and flow matching: key milestones over seven years, pr
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/models-diffusion-history.jpg
+image_alt_zh: '扩散模型技术演进'
+image_credit_zh: 'Wikimedia Commons'
+image_source: 
+image2: /assets/diagrams/ai-models-diffusion-history-2.svg
+image2_alt_zh: '技术演进时间线'
+image2_credit_zh: '尘画自制示意图'
 commercial_ok: true
 ---
 

@@ -8,6 +8,10 @@ dek_en: 'The core move of diffusion models: each step predicts and subtracts noi
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-denoising.jpg
+image_alt_zh: 'File:Non-local means denoising example.png'
+image_credit_zh: 'Kriomet · CC0'
+image_source: https://upload.wikimedia.org/wikipedia/commons/7/74/Non-local_means_denoising_example.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 commercial_ok: true
 ---
 

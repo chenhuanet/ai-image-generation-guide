@@ -8,6 +8,10 @@ dek_en: 'Platforms refuse generation, content filters false-positive: understand
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/faults-prompt-rejected.jpg
+image_alt_zh: 'File:Rejection-sampling-icon-rounded.svg'
+image_credit_zh: 'Sergey Fedotov · CC BY-SA 4.0'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Rejection-sampling-icon-rounded.svg/1280px-Rejection-sampling-icon-rounded.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

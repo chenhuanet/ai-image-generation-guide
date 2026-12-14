@@ -8,6 +8,9 @@ dek_en: Replace U-Net with Transformer blocks for denoising; SD3 and Flux's choi
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/diagrams/ai-basics-dit.svg
+image_alt_zh: 'DiT：Transformer 主干'
+image_credit_zh: '尘画自制示意图'
 commercial_ok: true
 ---
 

@@ -8,6 +8,10 @@ dek_en: 'The new forms of 2025–2026: agent-internal generation, platform agent
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/agent-agent-ecosystem.jpg
+image_alt_zh: 'File:JULY 2024 COBERMS RESEARCH WORK AT KONGO VILLAGE.jpg'
+image_credit_zh: 'XCXNXH · CC BY-SA 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/c/cd/JULY_2024_COBERMS_RESEARCH_WORK_AT_KONGO_VILLAGE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

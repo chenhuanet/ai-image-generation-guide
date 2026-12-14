@@ -9,9 +9,9 @@ date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/basics-style-transfer.jpg
-image_alt_zh: "File:Neural Style Transfer, block diagram.svg"
-image_credit_zh: Zhang, Aston and Lipton, Zachary C. and  · CC BY-SA 4.0
-image_source: "https://upload.wikimedia.org/wikipedia/commons/4/42/Neural_Style_Transfer%2C_block_diagram.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+image_alt_zh: 'File:Style transfer.png'
+image_credit_zh: 'Mehrdad Yazdani · CC BY-SA 4.0'
+image_source: https://upload.wikimedia.org/wikipedia/commons/6/6b/Style_transfer.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 commercial_ok: true
 ---
 

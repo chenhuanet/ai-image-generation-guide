@@ -8,6 +8,10 @@ dek_en: 'A node-based workflow engine: freely compose generation pipelines, expo
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/tools-comfyui-guide.jpg
+image_alt_zh: 'File:Generic SDXL ComfyUI Nodes (2024) (cropped).png'
+image_credit_zh: 'MrAlanKoh, cropped by VulcanSphere · CC0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/c/c6/Generic_SDXL_ComfyUI_Nodes_%282024%29_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 
@@ -50,10 +54,10 @@ Windows / macOS / Linux (Python environment); official desktop app (Comfy Deskto
 Comparable to A1111 for the same model: SDXL about 8–12GB VRAM, Flux about 12–24GB (8–12GB quantised). Node-graph complexity does not add VRAM (same model, same resolution).
 
 ### Model support
-Widest: SD1.5/SDXL/SD3/Flux fully supported, fastest to follow new models (official and community nodes). The custom-node ecosystem is the biggest advantage: ControlNet variants, FaceDetailer, regional prompting, video, 3D, etc. all have community nodes.
+Widest: 'SD1.5/SDXL/SD3/Flux fully supported, fastest to follow new models (official and community nodes). The custom-node ecosystem is the biggest advantage: ControlNet variants, FaceDetailer, regional prompting, video, 3D, etc. all have community nodes.'
 
 ### Workflow capability
-Strongest: arbitrary pipeline composition, conditional branching, batch processing, API-ification. Learning curve: getting started needs 5–7 nodes (text-to-image); learn complex workflows as needed.
+Strongest: 'arbitrary pipeline composition, conditional branching, batch processing, API-ification. Learning curve: getting started needs 5–7 nodes (text-to-image); learn complex workflows as needed.'
 
 ### Getting started
 1. Install Comfy Desktop or the official repo;

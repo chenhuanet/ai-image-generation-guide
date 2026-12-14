@@ -8,6 +8,14 @@ dek_en: 'Stability AIs open-source image family: SD1.5 → SD2 → SDXL → SD3,
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/models-sd-family.jpg
+image_alt_zh: 'File:CMD Stable Diffusion.png'
+image_credit_zh: 'MrAlanKoh · CC BY-SA 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/1/1b/CMD_Stable_Diffusion.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
+image2: /assets/img/models-sd-family-2.jpg
+image2_alt_zh: 'File:Stable Diffusion - Rhino X Y Plot to show different Ste'
+image2_credit_zh: 'Stable Diffusion WebUI - Automatic1111 · Public domain'
+image2_source: 'https://upload.wikimedia.org/wikipedia/commons/2/20/Stable_Diffusion_-_Rhino_X_Y_Plot_to_show_different_Steps.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

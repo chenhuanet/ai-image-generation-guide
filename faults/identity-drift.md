@@ -8,6 +8,10 @@ dek_en: 'A characters face changes across images, features lost: combined fixes 
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/faults-identity-drift.jpg
+image_alt_zh: 'File:Boy Face from Venezuela.jpg'
+image_credit_zh: 'Wilfredo Rodríguez (Wilfredor) · CC0'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Boy_Face_from_Venezuela.jpg/1280px-Boy_Face_from_Venezuela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

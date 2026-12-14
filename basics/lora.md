@@ -9,9 +9,9 @@ date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/basics-lora.jpg
-image_alt_zh: "File:LoRaWAN-Architecture.svg"
-image_credit_zh: Lorawan-arch · CC0
-image_source: "https://upload.wikimedia.org/wikipedia/commons/0/0c/LoRaWAN-Architecture.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+image_alt_zh: 'File:Fine-tune Stable Diffusion with LoRA for as low as $1.w'
+image_credit_zh: 'Julien Simon · CC BY 3.0'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Fine-tune_Stable_Diffusion_with_LoRA_for_as_low_as_%241.webm/1280px-Fine-tune_Stable_Diffusion_with_LoRA_for_as_low_as_%241.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo
 commercial_ok: true
 ---
 

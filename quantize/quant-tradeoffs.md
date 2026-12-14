@@ -8,6 +8,10 @@ dek_en: 'What each precision step loses: detail, colour, structure, text; when q
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/quantize-quant-tradeoffs.jpg
+image_alt_zh: 'File:Security Tradeoff triangle.png'
+image_credit_zh: 'Tactical Tech Collective · CC BY 4.0'
+image_source: https://upload.wikimedia.org/wikipedia/commons/6/67/Security_Tradeoff_triangle.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 commercial_ok: true
 ---
 

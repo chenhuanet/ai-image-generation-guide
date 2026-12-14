@@ -8,6 +8,10 @@ dek_en: SD.Next is a multi-backend A1111 branch; Draw Things is the Apple-ecosys
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/tools-sd-next-drawthings.jpg
+image_alt_zh: 'File:F Grass by Ai Weiwei.jpg'
+image_credit_zh: 'Mx. Granger · CC0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/7/78/F_Grass_by_Ai_Weiwei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

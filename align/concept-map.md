@@ -8,6 +8,10 @@ dek_en: 'The same concept across platforms — names and mechanisms: weighting, 
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/align-concept-map.jpg
+image_alt_zh: 'File:Flagellum base diagram-en.svg'
+image_credit_zh: 'LadyofHats · Public domain'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Flagellum_base_diagram-en.svg/1280px-Flagellum_base_diagram-en.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

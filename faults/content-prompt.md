@@ -8,6 +8,10 @@ dek_en: 'Missing/extra objects, wrong scene, wrong count: prompt-layer locating 
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/faults-content-prompt.jpg
+image_alt_zh: 'File:Humanoid robot and woman retrieve infomation - includes'
+image_credit_zh: 'Polimorph · Public domain'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/0/0b/Humanoid_robot_and_woman_retrieve_infomation_-_includes_a_visible_typical_error_of_recent_AI_generated_pictures.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

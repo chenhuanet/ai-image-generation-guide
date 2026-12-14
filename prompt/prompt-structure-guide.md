@@ -8,6 +8,10 @@ dek_en: 'A reusable prompt skeleton: subject, scene, light, style, medium, exclu
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/prompt-prompt-structure-guide.jpg
+image_alt_zh: 'File:Weihnachten, Schriftzug "MERRY XMAS" -- 2020 -- 3710.jp'
+image_credit_zh: 'Dietmar Rabich · CC BY-SA 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/b/b7/Weihnachten%2C_Schriftzug_%22MERRY_XMAS%22_--_2020_--_3710.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

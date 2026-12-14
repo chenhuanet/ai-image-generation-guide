@@ -8,6 +8,10 @@ dek_en: Legal and ethical boundaries of generating real faces, imitating living 
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/compliance-likeness-rights.jpg
+image_alt_zh: 'File:John Jay (Gilbert Stuart portrait).jpg'
+image_credit_zh: 'Gilbert Stuart · Public domain'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/7/72/John_Jay_%28Gilbert_Stuart_portrait%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

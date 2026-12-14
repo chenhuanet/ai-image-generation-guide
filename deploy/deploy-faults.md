@@ -8,6 +8,10 @@ dek_en: 'Wont install, wont run, black images: locate causes by symptom, with fi
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/deploy-deploy-faults.jpg
+image_alt_zh: 'File:First Computer Bug, 1947.jpg'
+image_credit_zh: 'Courtesy of the Naval Surface Warfare Ce · Public domain'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/e/e7/First_Computer_Bug%2C_1947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

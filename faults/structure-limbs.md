@@ -8,6 +8,9 @@ dek_en: 'Broken hands, broken faces, extra fingers, twisted limbs: causes (model
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/diagrams/ai-faults-structure-limbs.svg
+image_alt_zh: '手部结构'
+image_credit_zh: '尘画自制示意图'
 commercial_ok: true
 ---
 

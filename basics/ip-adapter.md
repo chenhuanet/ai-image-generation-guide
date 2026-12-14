@@ -8,6 +8,10 @@ dek_en: Give generation image-conditioned style/content from one reference; inje
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-ip-adapter.jpg
+image_alt_zh: 'File:SpaceX Crew Dragon (cropped).jpg'
+image_credit_zh: 'NASA/SpaceX · Public domain'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/SpaceX_Crew_Dragon_%28cropped%29.jpg/1280px-SpaceX_Crew_Dragon_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

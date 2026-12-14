@@ -8,6 +8,10 @@ dek_en: 'safetensors/GGUF/FP8/INT8/INT4/Q4_K_M: what each format is, who uses it
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/quantize-quant-formats.jpg
+image_alt_zh: 'File:VTF File Icon.png'
+image_credit_zh: 'Joshadam14 · CC0'
+image_source: https://upload.wikimedia.org/wikipedia/commons/2/22/VTF_File_Icon.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 commercial_ok: true
 ---
 

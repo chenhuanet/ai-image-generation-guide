@@ -8,6 +8,10 @@ dek_en: 'Repainted regions seam against the original, light and shadow break: fi
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/faults-inpaint-seam.jpg
+image_alt_zh: 'File:2002 - coal seam fire in GLENNWOOD SPRINGS.jpg'
+image_credit_zh: 'SPC Scott Griffin, U.S. Army · Public domain'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/2002_-_coal_seam_fire_in_GLENNWOOD_SPRINGS.jpg/1280px-2002_-_coal_seam_fire_in_GLENNWOOD_SPRINGS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

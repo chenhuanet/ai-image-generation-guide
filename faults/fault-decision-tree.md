@@ -8,6 +8,10 @@ dek_en: 'From "the image is wrong" to "what to fix": a symptom-branch location f
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/faults-fault-decision-tree.jpg
+image_alt_zh: 'File:Decision Tree Depth 2.png'
+image_credit_zh: 'CollaborativeGeneticist · CC BY-SA 4.0'
+image_source: https://upload.wikimedia.org/wikipedia/commons/a/a8/Decision_Tree_Depth_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 commercial_ok: true
 ---
 

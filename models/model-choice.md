@@ -8,6 +8,14 @@ dek_en: 'Pick models by scenario: quick web generation, local control, text post
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/models-model-choice.jpg
+image_alt_zh: '模型选型分层'
+image_credit_zh: 'Chiswick Chap · CC BY-SA 4.0'
+image_source: https://upload.wikimedia.org/wikipedia/commons/a/a0/Wilson%27s_Matryoshka_Doll_Multilevel_Selection_Model.jpg
+image2: /assets/img/models-model-choice-2.jpg
+image2_alt_zh: '层次分析法选型'
+image2_credit_zh: 'Tsagdis, Angelis · Public domain'
+image2_source: https://upload.wikimedia.org/wikipedia/commons/4/43/The_use_of_the_Analytical_Hierarchy_Process_as_a_source_selection_methodology_and_its_potential_application_within_the_Hellenic_Air_Force_%28IA_theuseofanalytic109454016%29.pdf
 commercial_ok: true
 ---
 

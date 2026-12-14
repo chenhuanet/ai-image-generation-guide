@@ -8,6 +8,9 @@ dek_en: Train the model to learn "the flow from noise to image"; a more direct t
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/diagrams/ai-basics-flow-matching.svg
+image_alt_zh: 'Flow Matching：直线插值'
+image_credit_zh: '尘画自制示意图'
 commercial_ok: true
 ---
 
@@ -40,7 +43,7 @@ Flow Matching、流匹配、Rectified Flow、velocity prediction；Flux 官方�
 Flow Matching is a generative training objective: instead of learning "denoising", it learns a "velocity field" — given time t and position x, predict the flow direction from noise (t=0) to image (t=1). Generation integrates along this flow (numerically solving an ODE), walking from noise to image.
 
 ### Mechanism
-Training: sample time t and interpolation point x_t between noise and image (linear interpolation x_t = (1-t)·noise + t·image), let the model predict velocity v(x_t, t) = image - noise. Inference: start from noise, integrate the velocity field with an ODE solver (e.g. Euler) to t=1. Compared to diffusion's "stochastic denoising", flow matching is a deterministic straight path: more stable training, fewer sampling steps (Flux needs 20–30 steps, fewer with distillation).
+Training: 'sample time t and interpolation point x_t between noise and image (linear interpolation x_t = (1-t)·noise + t·image), let the model predict velocity v(x_t, t) = image - noise. Inference: start from noise, integrate the velocity field with an ODE solver (e.g. Euler) to t=1. Compared to diffusions "stochastic denoising", flow matching is a deterministic straight path: more stable training, fewer sampling steps (Flux needs 20–30 steps, fewer with distillation).'
 
 ### Key parameters
 - Interpolation path: linear interpolation is most common (Rectified Flow); other paths exist (OT-CFM);

@@ -8,6 +8,10 @@ dek_en: Weighting/exclusion/emphasis writing across the SD/MJ/natural-language f
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/align-weight-syntax-map.jpg
+image_alt_zh: 'File:Syntax tree - Affirmation (1a).png'
+image_credit_zh: 'Eredics · CC BY-SA 4.0'
+image_source: https://upload.wikimedia.org/wikipedia/commons/5/58/Syntax_tree_-_Affirmation_%281a%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 commercial_ok: true
 ---
 

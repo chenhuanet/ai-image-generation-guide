@@ -9,9 +9,9 @@ date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/basics-text-encoder.jpg
-image_alt_zh: "File:ComfyUI - CLIP Text Encode.png"
-image_credit_zh: MrAlanKoh · CC0
-image_source: "https://upload.wikimedia.org/wikipedia/commons/2/27/ComfyUI_-_CLIP_Text_Encode.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+image_alt_zh: 'File:ComfyUI - CLIP Text Encode.png'
+image_credit_zh: 'MrAlanKoh · CC0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/2/27/ComfyUI_-_CLIP_Text_Encode.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

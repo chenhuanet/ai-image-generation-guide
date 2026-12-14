@@ -8,10 +8,9 @@ dek_en: The knob controlling LoRA influence; 0.6–0.8 common, too high "burns" 
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
-image: /assets/img/basics-lora-weight.jpg
-image_alt_zh: "File:Conversion weight tables (IA CAT31070604).pdf"
-image_credit_zh: United States. Food Distribution Adminis · Public domain
-image_source: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Conversion_weight_tables_%28IA_CAT31070604%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+image: /assets/diagrams/ai-basics-lora-weight.svg
+image_alt_zh: 'LoRA 权重'
+image_credit_zh: '尘画自制示意图'
 commercial_ok: true
 ---
 

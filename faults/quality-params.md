@@ -8,6 +8,10 @@ dek_en: 'Blurry, noisy, oversaturated, artefacts: parameter-level fixes via CFG/
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/faults-quality-params.jpg
+image_alt_zh: 'File:Quality images logo.svg'
+image_credit_zh: 'LadyofHats · Public domain'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Quality_images_logo.svg/1280px-Quality_images_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

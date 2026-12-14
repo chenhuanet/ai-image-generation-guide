@@ -8,6 +8,10 @@ dek_en: 'Calling image models via API: pay per call, batchable, integrable into 
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-api-access.jpg
+image_alt_zh: 'File:Database management system diagram from 1978 workshop.p'
+image_credit_zh: 'U.S. Department of Commerce, National Bu · Public domain'
+image_source: https://upload.wikimedia.org/wikipedia/commons/4/41/Database_management_system_diagram_from_1978_workshop.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 commercial_ok: true
 ---
 

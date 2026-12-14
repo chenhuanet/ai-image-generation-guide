@@ -8,6 +8,10 @@ dek_en: 'Tag-style and natural-language captioning systems: how to write, how to
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/train-caption-guide.jpg
+image_alt_zh: 'File:Cc uppercase above caption Pinhead icon.svg'
+image_credit_zh: 'Quincy Morgan · CC0'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Cc_uppercase_above_caption_Pinhead_icon.svg/1280px-Cc_uppercase_above_caption_Pinhead_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

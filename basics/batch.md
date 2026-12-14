@@ -8,6 +8,10 @@ dek_en: Generate several images at once (different seeds/variants); VRAM and tim
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-batch.jpg
+image_alt_zh: 'File:Federal Information Processing Standards Publication- G'
+image_credit_zh: 'National Bureau of Standards · Public domain'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Federal_Information_Processing_Standards_Publication-_Guidelines_for_the_measurement_of_remote_batch_computer_service_%28IA_federalinformati72nati%29.pdf/page1-960px-Federal_Information_Processing_Standards_Publication-_Guidelines_for_the_measurement_of_remote_batch_computer_service_%28IA_federalinformati72nati%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

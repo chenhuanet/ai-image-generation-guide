@@ -9,9 +9,9 @@ date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/basics-sdxl.jpg
-image_alt_zh: "File:CMD Stable Diffusion.png"
-image_credit_zh: MrAlanKoh · CC BY-SA 4.0
-image_source: "https://upload.wikimedia.org/wikipedia/commons/1/1b/CMD_Stable_Diffusion.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+image_alt_zh: 'File:CMD Stable Diffusion.png'
+image_credit_zh: 'MrAlanKoh · CC BY-SA 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/1/1b/CMD_Stable_Diffusion.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 
@@ -41,7 +41,7 @@ SDXL、Stable Diffusion XL、XL；与 SD1.5、SD3、Flux 并列的模型系列�
 SDXL (Stable Diffusion XL) is Stability AI's 2023 open-source text-to-image model: native 1024×1024 resolution, two-stage architecture (base model composes + refiner model adds detail), a much larger U-Net and stronger text encoders (OpenCLIP bigG + optional T5). It is the mainstream open-source base after SD1.5.
 
 ### Mechanism
-Architecture: U-Net backbone (several times larger than SD1.5) + dual text encoders (OpenCLIP ViT-bigG + CLIP ViT-L) + VAE. Two stages: base model generates latents, refiner continues denoising in tail steps for detail. 1024-class resolution (1024×1024, 1152×896 buckets). Open licence (CreativeML Open RAIL++-M), commercial use allowed (with restriction clauses).
+Architecture: 'U-Net backbone (several times larger than SD1.5) + dual text encoders (OpenCLIP ViT-bigG + CLIP ViT-L) + VAE. Two stages: base model generates latents, refiner continues denoising in tail steps for detail. 1024-class resolution (1024×1024, 1152×896 buckets). Open licence (CreativeML Open RAIL++-M), commercial use allowed (with restriction clauses).'
 
 ### Key parameters
 - Resolution: 1024-class buckets (do not use 512, it breaks);

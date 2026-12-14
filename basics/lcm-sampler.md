@@ -8,6 +8,10 @@ dek_en: A few-step sampler paired with consistency models (LCM); 4–8 steps per
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-lcm-sampler.jpg
+image_alt_zh: 'File:OSIRIS-REx Sample Return Broadcast Media (SVS14416 - VO'
+image_credit_zh: 'NASAs Scientific Visualization Studio - · Public domain'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/OSIRIS-REx_Sample_Return_Broadcast_Media_%28SVS14416_-_VO_FAST_EDL_FIN%29.webm/1280px-OSIRIS-REx_Sample_Return_Broadcast_Media_%28SVS14416_-_VO_FAST_EDL_FIN%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo
 commercial_ok: true
 ---
 

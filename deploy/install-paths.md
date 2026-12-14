@@ -8,6 +8,10 @@ dek_en: Bundles, official repos, cloud platforms — three installation paths di
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/deploy-install-paths.jpg
+image_alt_zh: 'File:Fedora 22 installation process.png'
+image_credit_zh: 'Debrell · CC BY-SA 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/a/af/Fedora_22_installation_process.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 
@@ -51,4 +55,4 @@ Clone official GitHub repos (ComfyUI, A1111/Forge, Fooocus, InvokeAI), install p
 Comfy Cloud, RunPod, AutoDL, Liblib/RunningHub, etc.: rent GPUs or host workflows, use via browser. Pros: no hardware, no environment; cons: usage-based billing, data on platform, platform rules.
 
 ### Recommendation
-Beginners: bundle (Windows) or official installer (Mac). Advanced: official repo + venv. Batch/no hardware: cloud platform. They are not mutually exclusive: coexist (bundle daily + cloud peak).
+Beginners: 'bundle (Windows) or official installer (Mac). Advanced: official repo + venv. Batch/no hardware: cloud platform. They are not mutually exclusive: coexist (bundle daily + cloud peak).'

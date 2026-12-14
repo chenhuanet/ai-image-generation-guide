@@ -8,6 +8,10 @@ dek_en: '"Conversational" prompts for GPT Image/Nano Banana class: no syntax, re
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/prompt-natural-language-prompts.jpg
+image_alt_zh: 'File:A development of natural language processing tools.png'
+image_credit_zh: 'Cepice · CC BY-SA 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/4/43/A_development_of_natural_language_processing_tools.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

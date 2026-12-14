@@ -8,6 +8,10 @@ dek_en: 'An A1111 plugin: second-pass restoration of face/hand regions after gen
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-adetailer.jpg
+image_alt_zh: 'File:Spectrovenator ragei holotype face restoration detail b'
+image_credit_zh: 'Feliaspaleozoobr · CC BY-SA 4.0'
+image_source: https://upload.wikimedia.org/wikipedia/commons/3/3d/Spectrovenator_ragei_holotype_face_restoration_detail_by_Felipe_Elias.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 commercial_ok: true
 ---
 
@@ -37,7 +41,7 @@ ADetailer、AD、面部修复插件；ComfyUI 有对应节点（FaceDetailer 类
 ADetailer (After Detailer) is an A1111 WebUI plugin: after generation, it automatically detects face (and hand) regions, locates them with a detection model → crops the region → inpaints locally → pastes back. It specially fixes "broken hands, broken faces, blurry features".
 
 ### Mechanism
-Flow: generate the main image → use a YOLO-class detection model to find face/hands → high-denoise inpainting on that region (using the main prompt or ADetailer's own prompt) → blend back. Options: "face only", "face + hands", "hands only" detection targets, each with denoise strength and prompt.
+Flow: 'generate the main image → use a YOLO-class detection model to find face/hands → high-denoise inpainting on that region (using the main prompt or ADetailers own prompt) → blend back. Options: "face only", "face + hands", "hands only" detection targets, each with denoise strength and prompt.'
 
 ### Key parameters
 - Detection model: face_yolov8n / hand_yolov8n etc.;

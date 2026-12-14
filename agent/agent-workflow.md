@@ -8,6 +8,10 @@ dek_en: 'Embedding generation into automated flows: task decomposition, batch ex
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/agent-agent-workflow.jpg
+image_alt_zh: 'File:Automation workflow map.png'
+image_credit_zh: 'Resolve Systems, Inc. · CC BY-SA 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/b/b4/Automation_workflow_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

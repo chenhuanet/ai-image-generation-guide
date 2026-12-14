@@ -9,9 +9,9 @@ date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/basics-flux.jpg
-image_alt_zh: "File:FLUX P2-2.png"
-image_credit_zh: Flux using ComfyUI · Public domain
-image_source: "https://upload.wikimedia.org/wikipedia/commons/b/b7/FLUX_P2-2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+image_alt_zh: 'File:FLUX P2-2.png'
+image_credit_zh: 'Flux using ComfyUI · Public domain'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/b/b7/FLUX_P2-2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

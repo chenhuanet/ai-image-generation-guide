@@ -9,9 +9,9 @@ date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/basics-consistent-character.jpg
-image_alt_zh: "File:INTEGRITY - CULTURE OF INTEGRITY FOR NATION'S PROSPERIT"
-image_credit_zh: Shivajatayya Hiremath · CC0
-image_source: "https://upload.wikimedia.org/wikipedia/commons/7/7a/INTEGRITY_-_CULTURE_OF_INTEGRITY_FOR_NATION%27S_PROSPERITY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+image_alt_zh: 'File:INTEGRITY - CULTURE OF INTEGRITY FOR NATIONS PROSPERIT'
+image_credit_zh: 'Shivajatayya Hiremath · CC0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/7/7a/INTEGRITY_-_CULTURE_OF_INTEGRITY_FOR_NATION%27S_PROSPERITY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

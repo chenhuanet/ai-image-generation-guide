@@ -8,6 +8,10 @@ dek_en: The model memorises training data instead of learning features; samples 
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-overfitting.jpg
+image_alt_zh: 'File:Machine Learning Algorithms for Text Documents Classifi'
+image_credit_zh: 'Nihar Ranjan · CC BY-SA 4.0'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Machine_Learning_Algorithms_for_Text_Documents_Classification.pdf/page1-960px-Machine_Learning_Algorithms_for_Text_Documents_Classification.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

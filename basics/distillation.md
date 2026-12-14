@@ -9,9 +9,9 @@ date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/basics-distillation.jpg
-image_alt_zh: "File:Knowledge-distillation.png"
-image_credit_zh: Sajjad Abbasi, Mohsen Hajabdollahi, Nade · CC0
-image_source: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Knowledge-distillation.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+image_alt_zh: 'File:Knowledge-distillation.png'
+image_credit_zh: 'Sajjad Abbasi, Mohsen Hajabdollahi, Nade · CC0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/f/f4/Knowledge-distillation.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

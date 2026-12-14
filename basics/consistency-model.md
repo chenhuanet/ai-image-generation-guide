@@ -9,9 +9,9 @@ date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/basics-consistency-model.jpg
-image_alt_zh: "File:Eureka- a distributed shared memory system based on the"
-image_credit_zh: Tavares, Joao Alberto Vianna · Public domain
-image_source: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Eureka-_a_distributed_shared_memory_system_based_on_the_Lazy_Data_Merging_consistency_model_%28IA_eurekadistribute1094535209%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+image_alt_zh: 'File:Penny Cyclopaedia of the Society for the Diffusion of U'
+image_credit_zh: 'Wikimedia Commons'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Penny_Cyclopaedia_of_the_Society_for_the_Diffusion_of_Useful_Knowledge%2C_vol._4.pdf/page1-1280px-Penny_Cyclopaedia_of_the_Society_for_the_Diffusion_of_Useful_Knowledge%2C_vol._4.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 
@@ -44,7 +44,7 @@ Consistency Model、一致性模型、LCM、consistency distillation；ComfyUI �
 A Consistency Model is a generative model whose training objective is not "step-by-step denoising" but "mapping any noisy step directly to the clean image" consistently — points on the same trajectory map to the same endpoint. It makes few-step (even one-step) generation possible.
 
 ### Mechanism
-Training: use a teacher model (pretrained diffusion) to generate consistency constraints — sample two points along the denoising trajectory, require the model's outputs at both to match (consistency loss). Inference: one step (noise straight to image) or few steps (4–8). LCM (Latent Consistency Model) distills consistency into SD, enabling 4–8 steps with the LCM sampler.
+Training: 'use a teacher model (pretrained diffusion) to generate consistency constraints — sample two points along the denoising trajectory, require the models outputs at both to match (consistency loss). Inference: one step (noise straight to image) or few steps (4–8). LCM (Latent Consistency Model) distills consistency into SD, enabling 4–8 steps with the LCM sampler.'
 
 ### Key parameters
 - Steps: 1–8 for consistency models;

@@ -9,9 +9,9 @@ date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/basics-caption.jpg
-image_alt_zh: "File:Knowledge-to-text Natural Language Generation for Agglu"
-image_credit_zh: Eunice Moon · CC BY 4.0
-image_source: "https://upload.wikimedia.org/wikipedia/commons/9/95/Knowledge-to-text_Natural_Language_Generation_for_Agglutinating_African_Languages.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+image_alt_zh: 'File:Cologne - Panoramic Image of the old town at dusk.jpg'
+image_credit_zh: 'Ahgee · CC BY-SA 3.0'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Cologne_-_Panoramic_Image_of_the_old_town_at_dusk.jpg/1280px-Cologne_-_Panoramic_Image_of_the_old_town_at_dusk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

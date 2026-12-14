@@ -9,9 +9,9 @@ date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/basics-controlnet.jpg
-image_alt_zh: "File:Fig1 net tcp.jpg"
-image_credit_zh: Gopalpaliwal at English Wikibooks · CC BY-SA 2.5
-image_source: "https://upload.wikimedia.org/wikipedia/commons/4/40/Fig1_net_tcp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+image_alt_zh: 'File:Fig1 net tcp.jpg'
+image_credit_zh: 'Gopalpaliwal at English Wikibooks · CC BY-SA 2.5'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/4/40/Fig1_net_tcp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

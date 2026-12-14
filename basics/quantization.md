@@ -8,6 +8,10 @@ dek_en: Compress weights from high to low precision (FP16→FP8→INT8→INT4); 
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-quantization.jpg
+image_alt_zh: 'File:Delta-sigma modulation loop model with quantization noi'
+image_credit_zh: 'Em3rgent0rdr · CC0'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Delta-sigma_modulation_loop_model_with_quantization_noise.svg/1280px-Delta-sigma_modulation_loop_model_with_quantization_noise.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

@@ -8,6 +8,10 @@ dek_en: 'How Chinese prompts perform across models: native support vs translatio
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/prompt-chinese-prompts.jpg
+image_alt_zh: 'File:Jin Zhang Chinese calligraphy, one hundred images of go'
+image_credit_zh: 'Jin Zhang · Public domain'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/5/5e/Jin_Zhang_Chinese_calligraphy%2C_one_hundred_images_of_goldfish%2C_1909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

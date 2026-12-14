@@ -9,9 +9,9 @@ date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/basics-training-steps.jpg
-image_alt_zh: "File:The dynamic adaptation gain-learning rate – An efficien"
-image_credit_zh: Ioan Doré Landau / Grenoble Images Parol · Public domain
-image_source: "https://upload.wikimedia.org/wikipedia/commons/3/36/The_dynamic_adaptation_gain-learning_rate_%E2%80%93_An_efficient_solution_for_improving_adaptation-learning_transients%28Theory_and_applications%29_%28M%C3%A9diHAL_4492769%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+image_alt_zh: 'File:The dynamic adaptation gain-learning rate – An efficien'
+image_credit_zh: 'Ioan Doré Landau / Grenoble Images Parol · Public domain'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/The_dynamic_adaptation_gain-learning_rate_%E2%80%93_An_efficient_solution_for_improving_adaptation-learning_transients%28Theory_and_applications%29_%28M%C3%A9diHAL_4492769%29.webm/1280px-thumbnail.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo
 commercial_ok: true
 ---
 

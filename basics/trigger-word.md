@@ -8,6 +8,10 @@ dek_en: 'The "activation word" specified during training: write it at generation
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-trigger-word.jpg
+image_alt_zh: 'File:Keyword-research-competition-analysis.jpg'
+image_credit_zh: 'Nedmarx · CC BY-SA 3.0'
+image_source: https://upload.wikimedia.org/wikipedia/commons/d/d2/Keyword-research-competition-analysis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 commercial_ok: true
 ---
 

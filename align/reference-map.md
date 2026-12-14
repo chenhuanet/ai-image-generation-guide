@@ -8,6 +8,10 @@ dek_en: Style, content and face references across platforms — implementations 
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/align-reference-map.jpg
+image_alt_zh: 'File:Toronto Reference Library (01618)2.jpg'
+image_credit_zh: 'Rhododendrites · CC BY-SA 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/4/4c/Toronto_Reference_Library_%2801618%292.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

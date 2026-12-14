@@ -8,6 +8,10 @@ dek_en: 'Web/cloud image platforms: Jimeng, Doubao, Tongyi Wanxiang, Liblib, Run
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/tools-web-platforms.jpg
+image_alt_zh: 'File:Science Fantasy platform city on an exoplanet.png'
+image_credit_zh: 'https://www.weights.com/create prompted  · Public domain'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/2/2f/Science_Fantasy_platform_city_on_an_exoplanet.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

@@ -8,6 +8,9 @@ dek_en: Match "style" not content from a reference image; Midjourney's --sref is
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/diagrams/ai-basics-sref.svg
+image_alt_zh: '风格参考'
+image_credit_zh: '尘画自制示意图'
 commercial_ok: true
 ---
 

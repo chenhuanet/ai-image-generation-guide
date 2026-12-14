@@ -8,6 +8,10 @@ dek_en: The img2img knob for "keep vs repaint"; 0.2–0.4 refinement, 0.6–0.8 
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-denoise-strength.jpg
+image_alt_zh: 'File:Noise reduction in Audacity (0, 5, 12, 30 dB) (150Hz) ('
+image_credit_zh: 'Beta M · Public domain'
+image_source: https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png
 commercial_ok: true
 ---
 

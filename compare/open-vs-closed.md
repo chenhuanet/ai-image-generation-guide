@@ -8,6 +8,10 @@ dek_en: Open vs closed across control, ecosystem, cost, compliance and iteration
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/compare-open-vs-closed.jpg
+image_alt_zh: 'File:Open-Source-Tangram-Analogy-Transparency.png'
+image_credit_zh: 'Japolinario · CC BY 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/6/6f/Open-Source-Tangram-Analogy-Transparency.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

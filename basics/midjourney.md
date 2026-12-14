@@ -8,6 +8,10 @@ dek_en: 'A closed-source subscription image service: Discord/Web entrances, stro
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-midjourney.jpg
+image_alt_zh: 'File:Midjourney Emblem.svg'
+image_credit_zh: 'Midjourney (vector version by Tohaomg) · Public domain'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Midjourney_Emblem.svg/1280px-Midjourney_Emblem.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

@@ -8,6 +8,10 @@ dek_en: Ignore the first N tokens before encoding; an SD1.5 "style-word-first" t
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-clip-skip.jpg
+image_alt_zh: 'File:Poly-clip System iffa2019.jpg'
+image_credit_zh: 'Doris-at-Poly-clip-System · CC BY-SA 3.0'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Poly-clip_System_iffa2019.jpg/1280px-Poly-clip_System_iffa2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

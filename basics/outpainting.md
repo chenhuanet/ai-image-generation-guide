@@ -8,6 +8,9 @@ dek_en: Extend the frame outward (change ratio, add background); the model must 
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/diagrams/ai-basics-outpainting.svg
+image_alt_zh: '向外扩展画布'
+image_credit_zh: '尘画自制示意图'
 commercial_ok: true
 ---
 
@@ -39,7 +42,7 @@ outpainting、外扩、扩图、Zoom Out / Pan（Midjourney）；ComfyUI 常用 
 Outpainting extends an existing image outward: place the original in a larger canvas and let the model generate new content beyond its edges, changing the ratio or completing the background. It complements inpainting (which changes only masked regions): outpainting mainly changes the new area.
 
 ### Mechanism
-Flow: original image → placed in a larger canvas (usually centred) → model generates outside the edges (prompt may describe what to extend) → during generation the model must "see" the connection between original and new area. Common implementations: "img2img + edge mask" or "dedicated outpainting models"; Midjourney's Zoom Out / Pan are productised examples.
+Flow: 'original image → placed in a larger canvas (usually centred) → model generates outside the edges (prompt may describe what to extend) → during generation the model must "see" the connection between original and new area. Common implementations: "img2img + edge mask" or "dedicated outpainting models"; Midjourneys Zoom Out / Pan are productised examples.'
 
 ### Key parameters
 - Target canvas: the ratio and size to extend to (1:1 → 16:9, etc.);

@@ -8,6 +8,10 @@ dek_en: Know licence boundaries, platform terms and compliance duties before usi
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/learn-commercial-use.jpg
+image_alt_zh: 'File:Winterswijk (NL), Woold, Boven Slinge -- 2014 -- 3170.j'
+image_credit_zh: 'Dietmar Rabich · CC BY-SA 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/7/79/Winterswijk_%28NL%29%2C_Woold%2C_Boven_Slinge_--_2014_--_3170.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

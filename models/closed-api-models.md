@@ -8,6 +8,14 @@ dek_en: 'Commercial models accessed only via API: natural-language families (GPT
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/models-closed-api-models.jpg
+image_alt_zh: 'File:The Maas House.jpg'
+image_credit_zh: 'Jim Evans · CC BY-SA 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/1/18/The_Maas_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
+image2: /assets/img/models-closed-api-models-2.jpg
+image2_alt_zh: 'File:Digicrucifixion.jpg'
+image2_credit_zh: 'Ritul · CC BY 4.0'
+image2_source: 'https://upload.wikimedia.org/wikipedia/commons/c/ce/Digicrucifixion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

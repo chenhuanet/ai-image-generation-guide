@@ -8,6 +8,10 @@ dek_en: 'No install, no GPU: run the prompt-to-image-to-judgment loop three time
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/learn-zero-to-first-image.jpg
+image_alt_zh: 'File:AI generated image Chun Doo-hwan holding a Starbucks Ta'
+image_credit_zh: 'Unknown authorUnknown author · Public domain'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/e/eb/AI_generated_image_Chun_Doo-hwan_holding_a_Starbucks_Tank_series_tumbler_and_drink.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

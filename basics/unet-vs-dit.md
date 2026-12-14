@@ -8,6 +8,10 @@ dek_en: 'Two backbone generations traded off: U-Net saves VRAM, stable structure
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-unet-vs-dit.jpg
+image_alt_zh: 'File:Network-in-Network architecture vs VGG architecture.svg'
+image_credit_zh: 'Zhang, Aston and Lipton, Zachary C. and  · CC BY-SA 4.0'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Network-in-Network_architecture_vs_VGG_architecture.svg/1280px-Network-in-Network_architecture_vs_VGG_architecture.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

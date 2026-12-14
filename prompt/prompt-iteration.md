@@ -8,6 +8,10 @@ dek_en: 'How to revise when an image is wrong: locate by layer, minimal changes,
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/prompt-prompt-iteration.jpg
+image_alt_zh: 'File:Enterprise Life Cycle activities.jpg'
+image_credit_zh: 'Department of the Treasury Chief Informa · Public domain'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/5/51/Enterprise_Life_Cycle_activities.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

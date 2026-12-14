@@ -9,9 +9,9 @@ date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/basics-upscaling.jpg
-image_alt_zh: "File:Super-resolution example closeup.png"
-image_credit_zh: "User:Omegatron · CC BY-SA 3.0"
-image_source: "https://upload.wikimedia.org/wikipedia/commons/b/be/Super-resolution_example_closeup.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+image_alt_zh: 'File:Super-resolution example closeup.png'
+image_credit_zh: 'User:Omegatron · CC BY-SA 3.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/b/be/Super-resolution_example_closeup.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

@@ -8,6 +8,9 @@ dek_en: 'The duty to mark generated content as "AI-generated": explicit labels (
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/diagrams/ai-basics-ai-labeling.svg
+image_alt_zh: 'AI 自动打标流程'
+image_credit_zh: '尘画自制示意图'
 commercial_ok: true
 ---
 

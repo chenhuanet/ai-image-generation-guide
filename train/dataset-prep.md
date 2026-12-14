@@ -8,6 +8,10 @@ dek_en: 'Quantity, diversity, cleanliness, resolution: four gates for training d
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/train-dataset-prep.jpg
+image_alt_zh: 'File:Wiki-Green Survey and Data Collection 17.jpg'
+image_credit_zh: 'Jwale2 · CC BY-SA 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/c/c6/Wiki-Green_Survey_and_Data_Collection_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

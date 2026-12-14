@@ -9,9 +9,9 @@ date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/basics-steps.jpg
-image_alt_zh: "File:Stable Diffusion - Rhino X Y Plot to show different Ste"
-image_credit_zh: Stable Diffusion WebUI - Automatic1111 · Public domain
-image_source: "https://upload.wikimedia.org/wikipedia/commons/2/20/Stable_Diffusion_-_Rhino_X_Y_Plot_to_show_different_Steps.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+image_alt_zh: 'File:Stable Diffusion - Rhino X Y Plot to show different Ste'
+image_credit_zh: 'Stable Diffusion WebUI - Automatic1111 · Public domain'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/2/20/Stable_Diffusion_-_Rhino_X_Y_Plot_to_show_different_Steps.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

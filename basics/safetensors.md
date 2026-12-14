@@ -8,6 +8,10 @@ dek_en: 'A safe model-weight format: stores tensors only, executes no code; repl
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-safetensors.jpg
+image_alt_zh: 'File:Mary Jackson in a wind tunnel with a model at NASA Lang'
+image_credit_zh: 'Adam Cuerden · Public domain'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Mary_Jackson_in_a_wind_tunnel_with_a_model_at_NASA_Langley.jpg/1280px-Mary_Jackson_in_a_wind_tunnel_with_a_model_at_NASA_Langley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

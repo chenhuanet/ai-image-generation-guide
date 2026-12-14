@@ -8,6 +8,10 @@ dek_en: 'How to pick negative words, how long, how to weight: three mandatory cl
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/prompt-negative-prompt-guide.jpg
+image_alt_zh: 'File:Andreas Bohnenstengel Negative 01.jpg'
+image_credit_zh: 'Andreas Bohnenstengel · CC BY-SA 3.0 de'
+image_source: https://upload.wikimedia.org/wikipedia/commons/0/0e/Andreas_Bohnenstengel_Negative_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
 commercial_ok: true
 ---
 

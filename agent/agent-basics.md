@@ -8,6 +8,10 @@ dek_en: 'Letting AI agents call image generation directly: MCP, CLI and API inte
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/agent-agent-basics.jpg
+image_alt_zh: 'File:Artificial Intelligent Agent.png'
+image_credit_zh: 'Tcharon · CC0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/a/af/Artificial_Intelligent_Agent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

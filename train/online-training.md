@@ -8,6 +8,10 @@ dek_en: 'Web training on Liblib, Tusi, etc.: no environment, upload data and tra
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/train-online-training.jpg
+image_alt_zh: 'File:New Normal Learning Framework or NNL Framework.png'
+image_credit_zh: 'Khanb · CC BY-SA 4.0'
+image_source: 'https://upload.wikimedia.org/wikipedia/commons/e/ea/New_Normal_Learning_Framework_or_NNL_Framework.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true
 ---
 

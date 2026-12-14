@@ -8,6 +8,10 @@ dek_en: Manual, templated and agent-orchestrated production — efficiency and a
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/compare-workflow-efficiency.jpg
+image_alt_zh: 'File:Efficiency diagram by Zureks.svg'
+image_credit_zh: 'Zureks · Public domain'
+image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Efficiency_diagram_by_Zureks.svg/1280px-Efficiency_diagram_by_Zureks.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true
 ---
 

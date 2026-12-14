@@ -8,6 +8,9 @@ dek_en: 'Architecture, capability, ecosystem and cost across three technical rou
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/diagrams/ai-compare-sd-vs-flux-vs-closed.svg
+image_alt_zh: '三系对比'
+image_credit_zh: '尘画自制示意图'
 commercial_ok: true
 ---
 

@@ -8,6 +8,9 @@ dek_en: 'A site-wide term index: concepts, abbreviations, cross-platform aliases
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/diagrams/ai-glossary-glossary.svg
+image_alt_zh: '术语词典分区'
+image_credit_zh: '尘画自制示意图'
 commercial_ok: true
 ---
 
@@ -93,3 +96,86 @@ commercial_ok: true
 | 种子 | seed、--seed |
 | 负面提示词 | negative prompt、--no |
 | 风格参考 | sref、--sref、style reference |
+
+## English
+
+### A–C
+- **ADetailer**: an A1111 plugin that second-pass restores face/hand regions after generation (see ADetailer).
+- **API access**: calling image models via interface, pay-per-call, integrable (see API Access).
+- **CFG (classifier-free guidance)**: the prompt-adherence knob; too high oversaturates (see CFG).
+- **Checkpoint**: a full model weight file (.safetensors/.ckpt) (see Checkpoint).
+- **CLIP Skip**: an SD1.5 trick skipping prefix tokens (see CLIP Skip).
+- **ControlNet**: structural control via condition maps (see ControlNet).
+- **Control weight**: the ControlNet constraint knob (see Control Weight).
+
+### D–F
+- **DiT (Diffusion Transformer)**: Transformer blocks as the denoising backbone, used by SD3/Flux (see DiT).
+- **Dreambooth**: the classic method teaching a model a new concept from few images (see Dreambooth).
+- **Diffusion model**: the add-noise/denoise paradigm generative model (see Diffusion Model).
+- **Denoising**: the core action of diffusion models (see Denoising).
+- **Denoise strength**: the img2img keep-vs-repaint knob (see Denoise Strength).
+- **Flow Matching**: a training objective learning the velocity field (see Flow Matching).
+- **Fooocus**: a simplified one-click good-image tool (see Fooocus and InvokeAI).
+
+### G–L
+- **GGUF**: the llama.cpp-ecosystem quantisation format, borrowed by image models (see Quantization Format Genealogy).
+- **Hypernetwork**: an early personalisation method, superseded by LoRA (see Hypernetwork).
+- **img2img**: repainting from an existing image (see Image-to-Image).
+- **inpainting**: repainting only the masked region (see Inpainting).
+- **outpainting**: extending the frame outward (see Outpainting).
+- **IP-Adapter**: an image-conditioning injection module (see IP-Adapter).
+- **LoRA**: low-rank adaptation fine-tuning (see LoRA).
+- **LoRA weight**: the LoRA influence strength at inference (see LoRA Weight).
+- **LCM sampler**: a few-step sampler paired with consistency models (see LCM Sampler).
+
+### M–P
+- **Midjourney**: a closed-source subscription image service (see Midjourney).
+- **Nano Banana**: the codename for Gemini image generation (see Nano Banana).
+- **Negative prompt**: telling the model what to avoid (see Negative Prompt).
+- **Latent space**: the low-dimensional compressed representation of an image (see Latent Space).
+- **Quantization**: compressing weights to low precision to save VRAM (see Quantization).
+- **Prompt grammar families**: writing differences across SD/MJ/natural-language (see Prompt Grammar Families).
+
+### R–S
+- **Refiner**: the second stage of a two-stage model (see Refiner).
+- **Resolution**: output pixel size; must match training buckets (see Resolution).
+- **sref (style reference)**: matching a reference image's style (see sref).
+- **safetensors**: a safe model format (see safetensors).
+- **SDXL**: Stability AI's 1024 open-source model (see SDXL).
+- **Flux**: Black Forest Labs' DiT-family models (see Flux).
+- **Sampler**: the algorithm deciding how to denoise (see Sampler).
+- **Steps**: the number of denoising iterations (see Steps).
+- **Seed**: the starting point of randomness; fixed for reproduction (see Seed).
+
+### T–Z
+- **VAE**: the pixel-and-latent encoder/decoder (see VAE).
+- **xFormers**: an attention-optimisation library (see xFormers).
+- **U-Net**: the convolutional backbone of diffusion models (see U-Net).
+- **Text encoder**: the module turning prompts into tensors (see Text Encoder).
+- **Overfitting/underfitting**: training learned wrong / not learned (see Overfitting, Underfitting).
+- **Trigger word**: the activation word bound during training (see Trigger Word).
+- **Captioning**: writing labels for training images (see Captioning).
+- **Workflow**: a node-graph pipeline (see Workflow).
+- **VRAM**: decides which models can run (see VRAM).
+- **Batch**: generating several images at once (see Batch).
+- **Text rendering**: the model's ability to write text in images (see Text Rendering).
+- **Character consistency**: keeping the same face across images (see Character Consistency).
+- **Style transfer**: moving style without content (see Style Transfer).
+- **Distillation**: compressing many steps into few (see Distillation).
+- **Consistency model**: the one-step-reach model family (see Consistency Model).
+- **Model merge**: fusing weights by ratio (see Model Merge).
+- **AI content labeling**: explicit/implicit labeling duties (see AI Content Labeling).
+
+### Cross-platform alias quick reference
+| Concept | Aliases |
+|---|---|
+| Diffusion model | SD model, text-to-image model, denoising diffusion |
+| Sampler | sampler, sampling method, KSampler |
+| CFG | CFG scale, guidance scale, prompt strength |
+| LoRA | lora file, low-rank adaptation |
+| Text-to-image | txt2img, text-to-image |
+| Image-to-image | img2img, image-to-image |
+| Inpainting | inpainting, masked repaint |
+| Seed | seed, --seed |
+| Negative prompt | negative prompt, --no |
+| Style reference | sref, --sref, style reference |
