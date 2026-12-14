@@ -3,8 +3,8 @@ id: prompt-weighting
 kind: concept
 title_zh: 提示词加权
 title_en: Prompt Weighting
-dek_zh: "给提示词里的词加权重（(word:1.3)、::2）；控制「哪个词说了算」，SD 与 MJ 语法不同。"
-dek_en: "Weight words in the prompt ((word:1.3), ::2); control \"which word wins\" — SD and MJ syntaxes differ."
+dek_zh: '给提示词里的词加权重（(word:1.3)、::2）；控制「哪个词说了算」，SD 与 MJ 语法不同。'
+dek_en: 'Weight words in the prompt ((word:1.3), ::2); control \"which word wins\" — SD and MJ syntaxes differ.'
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"

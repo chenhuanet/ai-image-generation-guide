@@ -4,7 +4,7 @@ kind: concept
 title_zh: Nano Banana（Gemini 生图）
 title_en: Nano Banana (Gemini Image)
 dek_zh: Google Gemini 的生图能力代号：多语言文字渲染强、对话式编辑、参考图融合。
-dek_en: "The codename for Google Gemini's image generation: strong multilingual text rendering, conversational editing, reference-image fusion."
+dek_en: 'The codename for Google Geminis image generation: strong multilingual text rendering, conversational editing, reference-image fusion.'
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"

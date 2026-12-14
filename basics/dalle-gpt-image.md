@@ -4,7 +4,7 @@ kind: concept
 title_zh: DALL·E 与 GPT Image
 title_en: DALL·E and GPT Image
 dek_zh: OpenAI 的生图线：DALL·E 3 → GPT Image 系列；自然语言提示、对话式编辑、文字渲染强。
-dek_en: "OpenAI's image line: DALL·E 3 → GPT Image series; natural-language prompts, conversational editing, strong text rendering."
+dek_en: 'OpenAIs image line: DALL·E 3 → GPT Image series; natural-language prompts, conversational editing, strong text rendering.'
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"

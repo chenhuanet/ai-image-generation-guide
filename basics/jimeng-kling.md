@@ -4,7 +4,7 @@ kind: concept
 title_zh: 国产生图模型（即梦、可灵等）
 title_en: Domestic Image Models (Jimeng, Kling, etc.)
 dek_zh: 国内平台的生图能力：即梦、可灵、通义万相、豆包等；中文提示词与本土风格适配好。
-dek_en: "Domestic platforms' image capabilities: Jimeng, Kling, Tongyi Wanxiang, Doubao, etc.; good Chinese-prompt and local-style adaptation."
+dek_en: 'Domestic platforms image capabilities: Jimeng, Kling, Tongyi Wanxiang, Doubao, etc.; good Chinese-prompt and local-style adaptation.'
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"

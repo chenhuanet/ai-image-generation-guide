@@ -4,7 +4,7 @@ kind: concept
 title_zh: Civitai（模型社区）
 title_en: Civitai (Model Community)
 dek_zh: 全球最大的生图模型/LoRA 社区：模型分发、评分、示例图、教程；也是许可与版权争议集中地。
-dek_en: "The world's largest image-model/LoRA community: model distribution, ratings, samples, tutorials; also where licence and copyright disputes concentrate."
+dek_en: 'The worlds largest image-model/LoRA community: model distribution, ratings, samples, tutorials; also where licence and copyright disputes concentrate.'
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"

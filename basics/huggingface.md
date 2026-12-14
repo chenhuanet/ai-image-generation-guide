@@ -4,7 +4,7 @@ kind: concept
 title_zh: Hugging Face（模型平台）
 title_en: Hugging Face (Model Platform)
 dek_zh: 开源模型的事实标准仓库：模型卡、许可、数据集、Spaces 演示；Diffusers 库是生图生态基石。
-dek_en: "The de-facto standard repo for open models: model cards, licences, datasets, Spaces demos; the Diffusers library is the cornerstone of the image ecosystem."
+dek_en: 'The de-facto standard repo for open models: model cards, licences, datasets, Spaces demos; the Diffusers library is the cornerstone of the image ecosystem.'
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"

@@ -4,7 +4,7 @@ kind: concept
 title_zh: Ideogram
 title_en: Ideogram
 dek_zh: 以「图内文字」见长的生图服务：海报、招牌、Logo 类需求的首选之一。
-dek_en: "An image service known for in-image text: a first choice for posters, signs and logos."
+dek_en: 'An image service known for in-image text: a first choice for posters, signs and logos.'
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
