@@ -8,7 +8,7 @@ dek_en: The same prompt yields different results across versions; reproducibilit
   must be graded, not declared.
 date: '2026-12-02'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

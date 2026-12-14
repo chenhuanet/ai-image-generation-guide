@@ -7,7 +7,7 @@ dek_zh: 《人工智能生成合成内容标识办法》的显式/隐式标识�
 dek_en: Explicit/implicit labeling duties and scenario requirements of China's AI Content Labeling Measures.
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

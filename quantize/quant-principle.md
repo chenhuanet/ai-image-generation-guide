@@ -7,7 +7,7 @@ dek_zh: 为什么把权重从 16 位压到 8/4 位还能用：冗余、分布与
 dek_en: 'Why compressing weights from 16 to 8/4 bits still works: redundancy, distribution and error compensation.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

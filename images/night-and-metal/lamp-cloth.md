@@ -13,27 +13,22 @@ model: Seedream
 model_version: 2026-12 接口版本
 dimensions: 1373 × 1717
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 tier: L1
 rights_status_detail: CC-BY
 usage_code: U2
 rights_status: AI 生成 · 项目原创
-prompt_zh: 大幅面静物摄影，一盏熄灭的黄铜油灯被黑色亚麻布半遮住，布褶柔和，灯罩有轻微氧化，左侧低照度暖光，深褐背景，无文字，无水印，无人物，无手，4:5
-  竖构图
+prompt_zh: "大幅面静物摄影，一盏熄灭的黄铜油灯被黑色亚麻布半遮住，布褶柔和，灯罩有轻微氧化，左侧低照度暖光，深褐背景，无文字，无水印，无人物，无手，4:5"
 prompt_en: large-format still life, an extinguished brass oil lamp half-covered by
-  black linen, soft folds, slight oxidation on the shade, low warm light from the
-  left, deep brown ground, no text, no watermark, no people, no hands, vertical 4:5
 negative_zh: 文字、水印、人物、手、火焰、点亮的灯、丝绸光泽、鲜艳金色、复杂背景
 negative_en: text, watermark, people, hands, flame, lit lamp, silk sheen, bright gold,
-  busy background
 seed: 未回传
 steps: 接口默认
 sampler: 接口默认
 recipe: lamp-cloth
 disclosure_zh: 本图为 AI 生成图像，不是照片、绘画或历史档案；不得作为现实事件的证据使用。
 disclosure_en: This is an AI-generated image, not a photograph, painting or historical
-  document; it must not be used as evidence of a real event.
 ---
 
 ## 中文

@@ -7,7 +7,7 @@ dek_zh: 重绘区域与原图接茬明显、光影断裂：遮罩、强度、上
 dek_en: 'Repainted regions seam against the original, light and shadow break: fixes via mask, strength and context.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

@@ -7,7 +7,7 @@ dek_zh: 国内流行的整合包：解压即用、内置中文界面与常用扩
 dek_en: 'Popular domestic bundles: unzip and run, built-in Chinese UI and common extensions; mind version updates and source safety.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

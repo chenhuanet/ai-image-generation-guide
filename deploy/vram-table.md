@@ -7,7 +7,7 @@ dek_zh: 各档显存能跑什么模型、什么分辨率、什么批量；部署
 dek_en: What each VRAM tier can run — models, resolutions, batches; check this table before deploying.
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

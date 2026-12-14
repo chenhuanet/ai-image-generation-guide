@@ -6,19 +6,16 @@ title_zh: 叶与镜 · 配方
 title_en: Leaf and Mirror · Recipe
 model: Seedream
 model_version: 2026-12 接口版本
-prompt_zh: 大幅面静物摄影，一片干枯的叶子和一块三角形镜片放在深色石板上，镜片反射出模糊的窗光，冷灰与暖褐对比，极简构图，无文字，无人物，4:5 竖构图
+prompt_zh: "大幅面静物摄影，一片干枯的叶子和一块三角形镜片放在深色石板上，镜片反射出模糊的窗光，冷灰与暖褐对比，极简构图，无文字，无人物，4:5 竖构图"
 prompt_en: large-format still life, a dried leaf and a triangular mirror shard on
-  dark stone, the mirror reflecting a blurred window, cool grey against warm brown,
-  minimal composition, no text, no people, vertical 4:5
 negative_zh: 文字、水印、人物、手、完美对称、过度景深、彩虹色散、漂浮
 negative_en: text, watermark, people, hands, perfect symmetry, excessive depth of
-  field, rainbow dispersion, floating
 size: 1373 × 1717
 seed: 未回传
 steps: 接口默认
 sampler: 接口默认
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 created: '2026-12-02'
 reproducibility: 部分：seed 与采样器未由接口回传

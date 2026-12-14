@@ -8,6 +8,10 @@ dek_en: The model family making "one step from noise to image" possible; LCM is 
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-consistency-model.jpg
+image_alt_zh: "File:Eureka- a distributed shared memory system based on the"
+image_credit_zh: Tavares, Joao Alberto Vianna · Public domain
+image_source: "https://upload.wikimedia.org/wikipedia/commons/3/3b/Eureka-_a_distributed_shared_memory_system_based_on_the_Lazy_Data_Merging_consistency_model_%28IA_eurekadistribute1094535209%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

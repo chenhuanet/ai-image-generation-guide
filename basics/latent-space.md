@@ -8,6 +8,10 @@ dek_en: The compressed low-dimensional representation of an image; most diffusio
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-latent-space.jpg
+image_alt_zh: "File:Real-time 3D sonar modeling and visualization (IA realt"
+image_credit_zh: Holliday, Timothy M. · Public domain
+image_source: "https://upload.wikimedia.org/wikipedia/commons/a/a3/Real-time_3D_sonar_modeling_and_visualization_%28IA_realtime3dsonarm00holl%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

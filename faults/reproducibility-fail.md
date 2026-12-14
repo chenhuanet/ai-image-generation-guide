@@ -7,7 +7,7 @@ dek_zh: 同参数不同结果：种子、参数、模型、平台四要素的排
 dek_en: 'Same parameters, different results: a排查 order over seed, parameters, model and platform.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

@@ -6,19 +6,16 @@ title_zh: 灰与盐 · 配方
 title_en: Ash and Salt · Recipe
 model: Seedream
 model_version: 2026-12 接口版本
-prompt_zh: 大幅面静物摄影，一小堆灰色灰烬与粗盐粒并置在深色石板上，侧光切出颗粒与细影，背景是暗灰墙面，低饱和，无文字，无水印，无人物，无手，4:5 竖构图
+prompt_zh: "大幅面静物摄影，一小堆灰色灰烬与粗盐粒并置在深色石板上，侧光切出颗粒与细影，背景是暗灰墙面，低饱和，无文字，无水印，无人物，无手，4:5 竖构图"
 prompt_en: large-format still life, a small mound of grey ash beside coarse salt on
-  dark slate, side light cutting grain and fine shadows, dark grey wall behind, low
-  saturation, no text, no watermark, no people, no hands, vertical 4:5
 negative_zh: 文字、水印、人物、手、彩色颗粒、糖、雪、过度锐化、复杂背景
 negative_en: text, watermark, people, hands, coloured grains, sugar, snow, oversharpening,
-  busy background
 size: 1373 × 1717
 seed: 未回传
 steps: 接口默认
 sampler: 接口默认
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 created: '2026-12-02'
 reproducibility: 部分：seed 与采样器未由接口回传

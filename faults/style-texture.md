@@ -7,7 +7,7 @@ dek_zh: 调性跑偏、风格词无效、塑料感、过度锐化：风格层定
 dek_en: 'Tone drifted, style word ineffective, plastic look, oversharpening: style-layer locating and fixes.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

@@ -7,7 +7,7 @@ dek_zh: 自媒体/电商/出海/游戏四类场景的合规自查项，逐项打
 dek_en: Compliance self-check items for self-media/e-commerce/overseas/game scenarios; tick every item before production.
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

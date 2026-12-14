@@ -6,19 +6,16 @@ title_zh: 光柱 · 配方
 title_en: Shaft of Light · Recipe
 model: Seedream
 model_version: 2026-12 接口版本
-prompt_zh: 大幅面静物摄影，黑暗房间里一束光从高窗斜射进来，空气中悬浮的尘埃形成可见光柱，下方是一张空木桌，极简，深黑与暖灰，无文字，无人物，4:5 竖构图
+prompt_zh: "大幅面静物摄影，黑暗房间里一束光从高窗斜射进来，空气中悬浮的尘埃形成可见光柱，下方是一张空木桌，极简，深黑与暖灰，无文字，无人物，4:5 竖构图"
 prompt_en: large-format still life, a shaft of light entering a dark room from a high
-  window, dust suspended in the air making the beam visible, an empty wooden table
-  below, minimal, deep black and warm grey, no text, no people, vertical 4:5
 negative_zh: 文字、水印、人物、手、体积光插件感、过曝窗、彩色光束、家具杂物
 negative_en: text, watermark, people, hands, fake volumetric-light plug-in look, blown
-  window, coloured beam, furniture clutter
 size: 1373 × 1717
 seed: 未回传
 steps: 接口默认
 sampler: 接口默认
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 created: '2026-12-02'
 reproducibility: 部分：seed 与采样器未由接口回传

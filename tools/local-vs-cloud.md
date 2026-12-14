@@ -7,7 +7,7 @@ dek_zh: 控制权、成本、合规、迭代速度的四维权衡：没有绝对
 dek_en: 'A four-way trade-off of control, cost, compliance and iteration speed: no absolute better, only scenario fit.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

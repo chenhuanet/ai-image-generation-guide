@@ -7,7 +7,7 @@ dek_zh: 节点式工作流引擎：自由组合生成管线、可导出 API、�
 dek_en: 'A node-based workflow engine: freely compose generation pipelines, export APIs, largest extension ecosystem; the barrier is node thinking.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

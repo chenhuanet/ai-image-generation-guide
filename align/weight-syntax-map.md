@@ -7,7 +7,7 @@ dek_zh: SD/MJ/自然语言三族的「加权/排除/强调」写法逐项对照�
 dek_en: Weighting/exclusion/emphasis writing across the SD/MJ/natural-language families, item by item; mixing fails.
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

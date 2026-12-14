@@ -8,6 +8,10 @@ dek_en: 'Domestic platforms image capabilities: Jimeng, Kling, Tongyi Wanxiang, 
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-jimeng-kling.jpg
+image_alt_zh: "File:兩儀四象八卦 Liangyi-sixiang-bagua - panoramio.jpg"
+image_credit_zh: lienyuan lee · CC BY 3.0
+image_source: "https://upload.wikimedia.org/wikipedia/commons/4/41/%E5%85%A9%E5%84%80%E5%9B%9B%E8%B1%A1%E5%85%AB%E5%8D%A6_Liangyi-sixiang-bagua_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

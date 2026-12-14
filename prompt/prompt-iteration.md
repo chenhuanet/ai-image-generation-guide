@@ -7,7 +7,7 @@ dek_zh: 出图不对怎么改：按层定位、最小改动、对照验证，不
 dek_en: 'How to revise when an image is wrong: locate by layer, minimal changes, controlled verification — no restarts.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

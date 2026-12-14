@@ -7,7 +7,7 @@ dek_zh: GPT Image/Nano Banana 一类「说话式」提示词：无语法、靠�
 dek_en: '"Conversational" prompts for GPT Image/Nano Banana class: no syntax, rely on description strength and word order.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

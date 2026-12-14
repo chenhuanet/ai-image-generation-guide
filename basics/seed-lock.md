@@ -8,6 +8,10 @@ dek_en: 'Reproducing composition by fixing the seed: seed + prompt + parameters 
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-seed-lock.jpg
+image_alt_zh: "File:Разнообразие семян.jpg"
+image_credit_zh: Alexander Klepnev · CC BY 4.0
+image_source: "https://upload.wikimedia.org/wikipedia/commons/d/dc/%D0%A0%D0%B0%D0%B7%D0%BD%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%B8%D0%B5_%D1%81%D0%B5%D0%BC%D1%8F%D0%BD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

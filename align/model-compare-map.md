@@ -7,7 +7,7 @@ dek_zh: 主流模型家族的能力矩阵：文字、结构、中文、显存、
 dek_en: 'A capability matrix of mainstream model families: text, structure, Chinese, VRAM, licence, ecosystem.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

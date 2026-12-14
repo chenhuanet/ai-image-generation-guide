@@ -10,7 +10,7 @@ year: 2026
 count: 6
 cover: light-dust
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

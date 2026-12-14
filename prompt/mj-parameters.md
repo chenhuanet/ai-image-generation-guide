@@ -7,7 +7,7 @@ dek_zh: --ar/--sref/--stylize/--chaos/--seed/--no 等旗标的含义、取值与
 dek_en: What --ar/--sref/--stylize/--chaos/--seed/--no flags mean, their values and combinations.
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

@@ -7,7 +7,7 @@ dek_zh: 装不上、跑不动、出黑图：按症状定位原因，逐条给修
 dek_en: 'Wont install, wont run, black images: locate causes by symptom, with fix paths for each.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

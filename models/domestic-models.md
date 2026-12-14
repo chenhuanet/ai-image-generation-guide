@@ -7,7 +7,7 @@ dek_zh: 国内平台自研/托管的生图模型：中文语义与本土审美�
 dek_en: 'Domestically developed/hosted image models: Chinese-semantics and local-aesthetics adaptation, mostly open APIs.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

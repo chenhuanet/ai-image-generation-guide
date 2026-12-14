@@ -7,7 +7,7 @@ dek_zh: 控制权、生态、成本、合规、迭代五个维度的开源/闭�
 dek_en: Open vs closed across control, ecosystem, cost, compliance and iteration — plus selection logic.
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

@@ -7,7 +7,7 @@ dek_zh: 只通过接口访问的商用模型：自然语言系（GPT Image、Nan
 dek_en: 'Commercial models accessed only via API: natural-language families (GPT Image, Nano Banana) and text families (Ideogram) as representatives.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

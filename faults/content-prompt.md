@@ -7,7 +7,7 @@ dek_zh: 物件缺失/多余、场景不对、数量错：提示词层定位与�
 dek_en: 'Missing/extra objects, wrong scene, wrong count: prompt-layer locating and fixes.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

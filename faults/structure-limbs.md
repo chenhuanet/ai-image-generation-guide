@@ -7,7 +7,7 @@ dek_zh: 手崩、脸崩、多指、肢体扭曲：成因（模型能力 + 提示
 dek_en: 'Broken hands, broken faces, extra fingers, twisted limbs: causes (model capability + prompt + parameters) and fix paths.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

@@ -7,7 +7,7 @@ dek_zh: safetensors/GGUF/FP8/INT8/INT4/Q4_K_M：各格式是什么、谁用、�
 dek_en: 'safetensors/GGUF/FP8/INT8/INT4/Q4_K_M: what each format is, who uses it, how to choose.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

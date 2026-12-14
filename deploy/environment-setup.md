@@ -7,7 +7,7 @@ dek_zh: Python、CUDA、PyTorch、依赖冲突：本地部署的三大坑与解�
 dek_en: 'Python, CUDA, PyTorch, dependency conflicts: the three big traps of local deployment and their fixes.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

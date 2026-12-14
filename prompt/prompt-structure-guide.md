@@ -7,7 +7,7 @@ dek_zh: 可复用的提示词骨架：主体、场景、光线、风格、媒介
 dek_en: 'A reusable prompt skeleton: subject, scene, light, style, medium, exclusions — combine as needed.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

@@ -7,7 +7,7 @@ dek_zh: 三条技术路线的架构、能力、生态、成本对照：U-Net 系
 dek_en: 'Architecture, capability, ecosystem and cost across three technical routes: U-Net families, DiT families, closed-service families.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

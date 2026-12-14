@@ -8,6 +8,10 @@ dek_en: The model fails to learn the feature; samples do not resemble the subjec
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-underfitting.jpg
+image_alt_zh: "File:Underfitting e overfitting.png"
+image_credit_zh: Leomaurodesenv · CC BY-SA 4.0
+image_source: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Underfitting_e_overfitting.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

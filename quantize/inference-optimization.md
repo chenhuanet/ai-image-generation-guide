@@ -7,7 +7,7 @@ dek_zh: 量化之外的提速手段：注意力优化、torch.compile、分块�
 dek_en: 'Speed-ups beyond quantisation: attention optimisation, torch.compile, chunked loading, batching.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

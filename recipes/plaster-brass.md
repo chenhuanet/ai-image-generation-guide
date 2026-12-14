@@ -6,19 +6,16 @@ title_zh: 灰泥与黄铜 · 配方
 title_en: Plaster and Brass · Recipe
 model: Seedream
 model_version: 2026-12 接口版本
-prompt_zh: 大幅面静物摄影，剥落的灰泥墙面局部，一道细裂缝穿过画面，前面立着一根黄铜细杆，斜射日光切出清楚的阴影，低饱和灰褐色，无文字，无人物，4:5 竖构图
+prompt_zh: "大幅面静物摄影，剥落的灰泥墙面局部，一道细裂缝穿过画面，前面立着一根黄铜细杆，斜射日光切出清楚的阴影，低饱和灰褐色，无文字，无人物，4:5 竖构图"
 prompt_en: large-format still life, a section of peeling plaster with a fine crack
-  running across, a thin brass rod standing in front, raking sunlight cutting a clear
-  shadow, desaturated grey-brown, no text, no people, vertical 4:5
 negative_zh: 文字、水印、人物、手、过锐、HDR、暖色滤镜、装饰花纹
 negative_en: text, watermark, people, hands, oversharpening, HDR, warm filter, ornamental
-  pattern
 size: 1373 × 1717
 seed: 未回传
 steps: 接口默认
 sampler: 接口默认
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 created: '2026-12-02'
 reproducibility: 部分：seed 与采样器未由接口回传

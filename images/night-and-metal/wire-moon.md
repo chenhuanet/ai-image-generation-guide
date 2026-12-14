@@ -13,26 +13,22 @@ model: Seedream
 model_version: 2026-12 接口版本
 dimensions: 1373 × 1717
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 tier: L1
 rights_status_detail: CC-BY
 usage_code: U2
 rights_status: AI 生成 · 项目原创
-prompt_zh: 大幅面静物摄影，一个细钢线圈立在浅色石膏球上，下面是一块深色石板，冷光从右后方来，线影落在球面，极简，无文字，无水印，无人物，无手，4:5 竖构图
+prompt_zh: "大幅面静物摄影，一个细钢线圈立在浅色石膏球上，下面是一块深色石板，冷光从右后方来，线影落在球面，极简，无文字，无水印，无人物，无手，4:5 竖构图"
 prompt_en: large-format still life, a thin steel ring standing on a pale plaster sphere,
-  dark slate below, cold light from rear right, the ring shadow falling across the
-  sphere, minimal, no text, no watermark, no people, no hands, vertical 4:5
 negative_zh: 文字、水印、人物、手、完美圆环、金属镜面、漂浮、复杂背景、彩色光
 negative_en: text, watermark, people, hands, perfect circle, mirror metal, floating,
-  busy background, coloured light
 seed: 未回传
 steps: 接口默认
 sampler: 接口默认
 recipe: wire-moon
 disclosure_zh: 本图为 AI 生成图像，不是照片、绘画或历史档案；不得作为现实事件的证据使用。
 disclosure_en: This is an AI-generated image, not a photograph, painting or historical
-  document; it must not be used as evidence of a real event.
 ---
 
 ## 中文

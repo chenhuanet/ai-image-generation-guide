@@ -8,6 +8,10 @@ dek_en: The algorithm deciding how each denoising step is taken; DPM, Euler, Uni
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-sampler.jpg
+image_alt_zh: "File:A probe or passive diffusion sampler (14530254926).jpg"
+image_credit_zh: USEPA Environmental-Protection-Agency · Public domain
+image_source: "https://upload.wikimedia.org/wikipedia/commons/2/2a/A_probe_or_passive_diffusion_sampler_%2814530254926%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

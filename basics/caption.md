@@ -8,6 +8,10 @@ dek_en: 'Label training images: words in the caption become variables, words omi
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-caption.jpg
+image_alt_zh: "File:Knowledge-to-text Natural Language Generation for Agglu"
+image_credit_zh: Eunice Moon · CC BY 4.0
+image_source: "https://upload.wikimedia.org/wikipedia/commons/9/95/Knowledge-to-text_Natural_Language_Generation_for_Agglutinating_African_Languages.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

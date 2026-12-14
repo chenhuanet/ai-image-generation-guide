@@ -7,7 +7,7 @@ dek_zh: 平台拒绝生成、内容过滤误伤：理解过滤机制与合规写
 dek_en: 'Platforms refuse generation, content filters false-positive: understand filtering and write compliantly.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

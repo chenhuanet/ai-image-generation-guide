@@ -7,7 +7,7 @@ dek_zh: Stability AI 的开源生图系列：SD1.5 → SD2 → SDXL → SD3，�
 dek_en: 'Stability AIs open-source image family: SD1.5 → SD2 → SDXL → SD3, the cornerstone of the open ecosystem.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

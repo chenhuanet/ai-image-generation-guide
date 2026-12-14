@@ -8,6 +8,10 @@ dek_en: 'OpenAIs image line: DALL·E 3 → GPT Image series; natural-language pr
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-dalle-gpt-image.jpg
+image_alt_zh: "File:DALL-E sample.png"
+image_credit_zh: DALL E artificial intelligence · Public domain
+image_source: "https://upload.wikimedia.org/wikipedia/commons/a/a3/DALL-E_sample.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

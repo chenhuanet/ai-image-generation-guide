@@ -7,7 +7,7 @@ dek_zh: 从 DDPM 到 DiT 与流匹配：扩散模型七年间的关键节点，�
 dek_en: 'From DDPM to DiT and flow matching: key milestones over seven years, principles and milestones only.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

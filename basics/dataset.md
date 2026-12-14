@@ -8,6 +8,10 @@ dek_en: 'The image collection for LoRA training: quantity, diversity and cleanli
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-dataset.jpg
+image_alt_zh: "File:ML dataset training validation test sets.png"
+image_credit_zh: Km121220 · CC BY-SA 4.0
+image_source: "https://upload.wikimedia.org/wikipedia/commons/b/bb/ML_dataset_training_validation_test_sets.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

@@ -8,7 +8,7 @@ dek_en: 'Break “looking good” into objects, light, viewing position and excl
   a structure you can revise, not a spell.'
 date: '2026-12-02'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

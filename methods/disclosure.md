@@ -8,7 +8,7 @@ dek_en: A label is not a footnote but part of the work; unlabelled AI images con
   the historical record.
 date: '2026-12-02'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

@@ -7,7 +7,7 @@ dek_zh: 比例怪、主体拉伸、重复出现：分辨率桶与比例匹配的
 dek_en: 'Odd ratios, stretched subjects, duplication: resolution-bucket and ratio-matching problems.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

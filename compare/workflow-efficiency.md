@@ -7,7 +7,7 @@ dek_zh: 手动、模板化、Agent 编排三种生产方式的效率与适用场
 dek_en: Manual, templated and agent-orchestrated production — efficiency and applicable scenarios.
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

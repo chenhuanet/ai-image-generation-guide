@@ -8,6 +8,10 @@ dek_en: Mix weights of multiple models/LoRAs proportionally into a new model; Ch
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-merge.jpg
+image_alt_zh: "File:IBM Model M Spanish Keyboard.jpg"
+image_credit_zh: Wilfredo Rodríguez (Wilfredor) · CC0
+image_source: "https://upload.wikimedia.org/wikipedia/commons/1/1b/IBM_Model_M_Spanish_Keyboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

@@ -8,7 +8,7 @@ dek_en: 'Between learning a style and producing under someone''s name there is a
   operational line: attribution, market substitution and recognisability.'
 date: '2026-12-02'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

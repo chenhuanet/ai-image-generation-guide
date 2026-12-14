@@ -7,7 +7,7 @@ dek_zh: 同一角色多张图换脸、特征丢失：LoRA、参考图、种子�
 dek_en: 'A characters face changes across images, features lost: combined fixes with LoRA, references and seed lock.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

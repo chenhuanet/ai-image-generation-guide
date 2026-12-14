@@ -8,6 +8,10 @@ dek_en: Load multiple LoRAs at once (style + character + object); weight balance
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-lora-stacking.jpg
+image_alt_zh: "File:Lora - Wassabi IMG 1372 (2596797731) (cropped).jpg"
+image_credit_zh: MyBand Magazine · CC BY-SA 2.0
+image_source: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Lora_-_Wassabi_IMG_1372_%282596797731%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

@@ -7,7 +7,7 @@ dek_zh: 哪些参数在哪些平台暴露：步数/CFG/采样器只有 SD 系有
 dek_en: 'Which parameters are exposed where: steps/CFG/sampler exist only in SD families; other platforms fix them internally.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

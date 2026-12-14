@@ -8,6 +8,10 @@ dek_en: 'The worlds largest image-model/LoRA community: model distribution, rati
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-civitai.jpg
+image_alt_zh: "File:Civitai logo 2026.svg"
+image_credit_zh: Civitai · Public domain
+image_source: "https://upload.wikimedia.org/wikipedia/commons/b/b2/Civitai_logo_2026.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

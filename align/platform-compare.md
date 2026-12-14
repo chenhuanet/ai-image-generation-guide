@@ -7,7 +7,7 @@ dek_zh: 本地/网页/订阅/API 四类平台的控制力、生态、成本结�
 dek_en: Control, ecosystem, cost structure and compliance across local/web/subscription/API platforms.
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

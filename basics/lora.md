@@ -8,6 +8,10 @@ dek_en: Train only a few low-rank matrices to add new things to a model; lightwe
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-lora.jpg
+image_alt_zh: "File:LoRaWAN-Architecture.svg"
+image_credit_zh: Lorawan-arch · CC0
+image_source: "https://upload.wikimedia.org/wikipedia/commons/0/0c/LoRaWAN-Architecture.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

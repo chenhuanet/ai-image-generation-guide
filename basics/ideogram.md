@@ -8,6 +8,10 @@ dek_en: 'An image service known for in-image text: a first choice for posters, s
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-ideogram.jpg
+image_alt_zh: "File:The Ideogram WTC Statue detail.jpg"
+image_credit_zh: David Barrie · CC BY 2.0
+image_source: "https://upload.wikimedia.org/wikipedia/commons/0/06/The_Ideogram_WTC_Statue_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

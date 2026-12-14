@@ -8,6 +8,10 @@ dek_en: Start from an existing image and repaint; denoise strength decides how m
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-img2img.jpg
+image_alt_zh: "File:Hip replacement Image 3684-PH.jpg"
+image_credit_zh: "X-ray Image ID: 3684. Photographer: Unkn · Public domain"
+image_source: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Hip_replacement_Image_3684-PH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

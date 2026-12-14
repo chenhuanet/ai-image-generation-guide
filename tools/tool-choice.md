@@ -7,7 +7,7 @@ dek_zh: 按控制需求选工具：要管线自由选 ComfyUI，要快选表单/
 dek_en: 'Pick tools by control needs: ComfyUI for pipeline freedom, forms/web for speed, InvokeAI for editing.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

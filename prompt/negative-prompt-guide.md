@@ -7,7 +7,7 @@ dek_zh: 负面词怎么选、多长、怎么加权：三类必排 + 场景特有
 dek_en: 'How to pick negative words, how long, how to weight: three mandatory classes plus scenario-specific items.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

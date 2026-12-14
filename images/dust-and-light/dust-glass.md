@@ -9,31 +9,26 @@ created: '2026-12-02'
 image: /assets/img/dust-glass.jpg
 alt_zh: 一块蒙尘的玻璃斜靠在旧木台上，暖光从左侧掠过
 alt_en: A dusted pane of glass leaning on an old wooden bench, warm light raking from
-  the left
 model: Seedream
 model_version: 2026-12 接口版本
 dimensions: 1373 × 1717
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 tier: L1
 rights_status_detail: CC-BY
 usage_code: U2
 rights_status: AI 生成 · 项目原创
-prompt_zh: 大幅面静物摄影，一块蒙尘的玻璃斜靠在旧木台上，尘埃在低角度暖光中可见，背景是深灰墙面，克制的博物馆式布光，细节清晰，无文字，无人物，4:5 竖构图
+prompt_zh: "大幅面静物摄影，一块蒙尘的玻璃斜靠在旧木台上，尘埃在低角度暖光中可见，背景是深灰墙面，克制的博物馆式布光，细节清晰，无文字，无人物，4:5 竖构图"
 prompt_en: large-format still life, a dusted pane of glass leaning against an old
-  wooden bench, dust visible in low warm side light, deep grey wall behind, restrained
-  museum lighting, precise detail, no text, no people, vertical 4:5
 negative_zh: 文字、水印、人物、手、过度锐化、塑料质感、霓虹色、复杂背景
 negative_en: text, watermark, people, hands, oversharpening, plastic texture, neon
-  colours, busy background
 seed: 未回传
 steps: 接口默认
 sampler: 接口默认
 recipe: dust-glass
 disclosure_zh: 本图为 AI 生成图像，不是照片、绘画或历史档案；不得作为现实事件的证据使用。
 disclosure_en: This is an AI-generated image, not a photograph, painting or historical
-  document; it must not be used as evidence of a real event.
 ---
 
 ## 中文

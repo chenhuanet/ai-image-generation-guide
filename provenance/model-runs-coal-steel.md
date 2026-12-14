@@ -9,7 +9,7 @@ dek_en: Model versions, files and reproducibility boundary for the three same-pr
 year: 2026
 created: '2026-12-02'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

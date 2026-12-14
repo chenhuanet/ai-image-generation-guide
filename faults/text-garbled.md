@@ -7,7 +7,7 @@ dek_zh: 图内文字乱码、拼错、排版乱：模型选择、提示词写法
 dek_en: 'Garbled, misspelled, misaligned in-image text: model choice, prompt writing and post-added text combined.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

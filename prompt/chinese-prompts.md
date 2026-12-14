@@ -7,7 +7,7 @@ dek_zh: 中文提示词在各模型的表现差异：原生支持 vs 翻译损�
 dek_en: 'How Chinese prompts perform across models: native support vs translation loss, when to use Chinese.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

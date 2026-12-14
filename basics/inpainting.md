@@ -8,6 +8,10 @@ dek_en: Repaint only the masked region, keep the rest; feather mask edges or sea
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-inpainting.jpg
+image_alt_zh: "File:Inpainting in Comfyui - Inpainting models.webm"
+image_credit_zh: Wolf Dynamics World - WDW · CC BY 3.0
+image_source: "https://upload.wikimedia.org/wikipedia/commons/4/40/Inpainting_in_Comfyui_-_Inpainting_models.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

@@ -6,19 +6,16 @@ title_zh: 线与月 · 配方
 title_en: Wire and Moon · Recipe
 model: Seedream
 model_version: 2026-12 接口版本
-prompt_zh: 大幅面静物摄影，一个细钢线圈立在浅色石膏球上，下面是一块深色石板，冷光从右后方来，线影落在球面，极简，无文字，无水印，无人物，无手，4:5 竖构图
+prompt_zh: "大幅面静物摄影，一个细钢线圈立在浅色石膏球上，下面是一块深色石板，冷光从右后方来，线影落在球面，极简，无文字，无水印，无人物，无手，4:5 竖构图"
 prompt_en: large-format still life, a thin steel ring standing on a pale plaster sphere,
-  dark slate below, cold light from rear right, the ring shadow falling across the
-  sphere, minimal, no text, no watermark, no people, no hands, vertical 4:5
 negative_zh: 文字、水印、人物、手、完美圆环、金属镜面、漂浮、复杂背景、彩色光
 negative_en: text, watermark, people, hands, perfect circle, mirror metal, floating,
-  busy background, coloured light
 size: 1373 × 1717
 seed: 未回传
 steps: 接口默认
 sampler: 接口默认
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 created: '2026-12-02'
 reproducibility: 部分：seed 与采样器未由接口回传

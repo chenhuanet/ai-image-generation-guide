@@ -7,7 +7,7 @@ dek_zh: 网页/云端生图平台：即梦、豆包、通义万相、Liblib、Ru
 dek_en: 'Web/cloud image platforms: Jimeng, Doubao, Tongyi Wanxiang, Liblib, RunningHub, etc. — zero deployment, ready to use.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

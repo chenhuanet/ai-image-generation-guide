@@ -7,7 +7,7 @@ dek_zh: img2img 的提示词写法：描述「变成什么」而非「现在是�
 dek_en: 'img2img prompt writing: describe "what it becomes", not "what it is"; strength and prompt work together.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

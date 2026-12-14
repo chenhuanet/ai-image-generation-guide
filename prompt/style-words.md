@@ -7,7 +7,7 @@ dek_zh: 风格词怎么用才有效：可识别的风格词、媒介词、时代
 dek_en: 'How to use style words effectively: recognisable style words, medium words, era words; avoid living-artist names.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

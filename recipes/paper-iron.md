@@ -6,19 +6,16 @@ title_zh: 纸与铁 · 配方
 title_en: Paper and Iron · Recipe
 model: Seedream
 model_version: 2026-12 接口版本
-prompt_zh: 大幅面静物摄影，折叠的米白色纸张压着一块生锈铁块，纸边有细微毛纤维，侧光来自左上方，深褐色背景，安静的档案感，无文字，无人物，4:5 竖构图
+prompt_zh: "大幅面静物摄影，折叠的米白色纸张压着一块生锈铁块，纸边有细微毛纤维，侧光来自左上方，深褐色背景，安静的档案感，无文字，无人物，4:5 竖构图"
 prompt_en: large-format still life, folded off-white paper weighed down by a rusty
-  iron block, fine paper fibres at the torn edge, side light from upper left, deep
-  brown background, quiet archival mood, no text, no people, vertical 4:5
 negative_zh: 文字、水印、人物、手、过曝、塑料反光、彩色灯光、悬浮物
 negative_en: text, watermark, people, hands, blown highlights, plastic reflections,
-  coloured lights, floating objects
 size: 1373 × 1717
 seed: 未回传
 steps: 接口默认
 sampler: 接口默认
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 created: '2026-12-02'
 reproducibility: 部分：seed 与采样器未由接口回传

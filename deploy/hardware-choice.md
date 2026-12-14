@@ -7,7 +7,7 @@ dek_zh: 显卡、内存、CPU 怎么选：显存是第一约束，架构决定�
 dek_en: 'How to pick GPU, RAM and CPU: VRAM is the first constraint, architecture decides ecosystem, RAM and CPU are supporting actors.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

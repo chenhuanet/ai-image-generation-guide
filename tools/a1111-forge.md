@@ -7,7 +7,7 @@ dek_zh: 表单式生图界面：A1111 生态最大，Forge 是低显存优化分
 dek_en: 'A form-based generation UI: A1111 has the largest ecosystem, Forge is its low-VRAM-optimised branch; one-click plugins.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

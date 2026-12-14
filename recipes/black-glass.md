@@ -6,21 +6,16 @@ title_zh: 黑玻璃 · 配方
 title_en: Black Glass · Recipe
 model: Seedream
 model_version: 2026-12 接口版本
-prompt_zh: 大幅面静物摄影，一块烟灰色玻璃斜靠在黑色铁块上，玻璃边缘有厚度，表面有薄尘，右侧冷光，背景是湿黑的墙，安静，无文字，无水印，无人物，无手，4:5
-  竖构图
+prompt_zh: "大幅面静物摄影，一块烟灰色玻璃斜靠在黑色铁块上，玻璃边缘有厚度，表面有薄尘，右侧冷光，背景是湿黑的墙，安静，无文字，无水印，无人物，无手，4:5"
 prompt_en: large-format still life, a smoked glass pane leaning against a black iron
-  block, visible thickness at the edge, a thin layer of dust, cold light from the
-  right, wet black wall behind, quiet, no text, no watermark, no people, no hands,
-  vertical 4:5
 negative_zh: 文字、水印、人物、手、镜面反射、绿色霓虹、完美透明、漂浮玻璃、复杂背景
 negative_en: text, watermark, people, hands, mirror reflection, green neon, perfectly
-  clear glass, floating glass, busy background
 size: 1373 × 1717
 seed: 未回传
 steps: 接口默认
 sampler: 接口默认
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 created: '2026-12-02'
 reproducibility: 部分：seed 与采样器未由接口回传

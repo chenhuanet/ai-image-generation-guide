@@ -7,7 +7,7 @@ dek_zh: LoRA 训练出来的东西不能用：过拟合、欠拟合、标签错�
 dek_en: 'A trained LoRA that does not work: diagnosing and fixing overfitting, underfitting, caption errors and poor data.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

@@ -7,7 +7,7 @@ dek_zh: 风格参考、内容参考、人脸参考在各平台的实现与差异
 dek_en: Style, content and face references across platforms — implementations and differences.
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

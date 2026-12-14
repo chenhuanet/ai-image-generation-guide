@@ -7,7 +7,7 @@ dek_zh: 两个「简化路线」工具：Fooocus 一键出好图（MJ 式简化�
 dek_en: 'Two "simplified-route" tools: Fooocus for one-click good images (MJ-style simplification), InvokeAI for a unified UI plus canvas editing.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

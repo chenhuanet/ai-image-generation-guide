@@ -8,6 +8,10 @@ dek_en: 'Weight words in the prompt ((word:1.3), ::2); control \"which word wins
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-prompt-weighting.jpg
+image_alt_zh: "File:Evaluation of a Modified AMSAA continuous reliability g"
+image_credit_zh: Negus, Scott L.;Woods, W. Max. · Public domain
+image_source: "https://upload.wikimedia.org/wikipedia/commons/8/86/Evaluation_of_a_Modified_AMSAA_continuous_reliability_growth_model_using_failure_discounting_and_weighting_factors._%28IA_evaluationofmodi00negu%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

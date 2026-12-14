@@ -6,20 +6,16 @@ title_zh: 灯与布 · 配方
 title_en: Lamp and Cloth · Recipe
 model: Seedream
 model_version: 2026-12 接口版本
-prompt_zh: 大幅面静物摄影，一盏熄灭的黄铜油灯被黑色亚麻布半遮住，布褶柔和，灯罩有轻微氧化，左侧低照度暖光，深褐背景，无文字，无水印，无人物，无手，4:5
-  竖构图
+prompt_zh: "大幅面静物摄影，一盏熄灭的黄铜油灯被黑色亚麻布半遮住，布褶柔和，灯罩有轻微氧化，左侧低照度暖光，深褐背景，无文字，无水印，无人物，无手，4:5"
 prompt_en: large-format still life, an extinguished brass oil lamp half-covered by
-  black linen, soft folds, slight oxidation on the shade, low warm light from the
-  left, deep brown ground, no text, no watermark, no people, no hands, vertical 4:5
 negative_zh: 文字、水印、人物、手、火焰、点亮的灯、丝绸光泽、鲜艳金色、复杂背景
 negative_en: text, watermark, people, hands, flame, lit lamp, silk sheen, bright gold,
-  busy background
 size: 1373 × 1717
 seed: 未回传
 steps: 接口默认
 sampler: 接口默认
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 created: '2026-12-02'
 reproducibility: 部分：seed 与采样器未由接口回传

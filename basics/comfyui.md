@@ -8,6 +8,10 @@ dek_en: 'A node-based image generation workflow engine: split generation into co
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-comfyui.jpg
+image_alt_zh: "File:Generic SDXL ComfyUI Nodes (2024) (cropped).png"
+image_credit_zh: MrAlanKoh, cropped by VulcanSphere · CC0
+image_source: "https://upload.wikimedia.org/wikipedia/commons/c/c6/Generic_SDXL_ComfyUI_Nodes_%282024%29_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

@@ -7,7 +7,7 @@ dek_zh: Black Forest Labs 的 DiT 系模型：dev/schnell/pro 三变体，文字
 dek_en: 'Black Forest Labs DiT-family models: dev/schnell/pro variants, strong text and structure, high VRAM demand.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

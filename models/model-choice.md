@@ -7,7 +7,7 @@ dek_zh: 按场景选模型：网页快速出图、本地可控、文字海报、
 dek_en: 'Pick models by scenario: quick web generation, local control, text posters, Chinese semantics, commercial compliance — each has its path.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

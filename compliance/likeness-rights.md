@@ -7,7 +7,7 @@ dek_zh: 生成真人面孔、模仿在世艺术家、用生成图「补拍」的
 dek_en: Legal and ethical boundaries of generating real faces, imitating living artists, and "re-shooting" with generated images.
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

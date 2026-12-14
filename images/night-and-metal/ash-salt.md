@@ -13,26 +13,22 @@ model: Seedream
 model_version: 2026-12 接口版本
 dimensions: 1373 × 1717
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 tier: L1
 rights_status_detail: CC-BY
 usage_code: U2
 rights_status: AI 生成 · 项目原创
-prompt_zh: 大幅面静物摄影，一小堆灰色灰烬与粗盐粒并置在深色石板上，侧光切出颗粒与细影，背景是暗灰墙面，低饱和，无文字，无水印，无人物，无手，4:5 竖构图
+prompt_zh: "大幅面静物摄影，一小堆灰色灰烬与粗盐粒并置在深色石板上，侧光切出颗粒与细影，背景是暗灰墙面，低饱和，无文字，无水印，无人物，无手，4:5 竖构图"
 prompt_en: large-format still life, a small mound of grey ash beside coarse salt on
-  dark slate, side light cutting grain and fine shadows, dark grey wall behind, low
-  saturation, no text, no watermark, no people, no hands, vertical 4:5
 negative_zh: 文字、水印、人物、手、彩色颗粒、糖、雪、过度锐化、复杂背景
 negative_en: text, watermark, people, hands, coloured grains, sugar, snow, oversharpening,
-  busy background
 seed: 未回传
 steps: 接口默认
 sampler: 接口默认
 recipe: ash-salt
 disclosure_zh: 本图为 AI 生成图像，不是照片、绘画或历史档案；不得作为现实事件的证据使用。
 disclosure_en: This is an AI-generated image, not a photograph, painting or historical
-  document; it must not be used as evidence of a real event.
 ---
 
 ## 中文

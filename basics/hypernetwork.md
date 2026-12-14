@@ -8,6 +8,10 @@ dek_en: A small network generates weight adjustments for the main network; an ea
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-hypernetwork.jpg
+image_alt_zh: "File:X-Y plot of algorithmically-generated AI art demonstrat"
+image_credit_zh: Benlisquare · CC BY-SA 4.0
+image_source: "https://upload.wikimedia.org/wikipedia/commons/5/5d/X-Y_plot_of_algorithmically-generated_AI_art_demonstrating_Hypernetworks.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

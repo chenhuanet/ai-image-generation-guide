@@ -7,7 +7,7 @@ dek_zh: 整合包、官方仓库、云平台三条安装路：省事程度、灵
 dek_en: Bundles, official repos, cloud platforms — three installation paths differing in convenience, flexibility and audience.
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

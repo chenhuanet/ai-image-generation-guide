@@ -8,6 +8,10 @@ dek_en: Tell the model what to avoid; not longer is better — exclude the three
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-negative-prompt.jpg
+image_alt_zh: "File:Party with no cake.png"
+image_credit_zh: hotpot.ai/art-generator · Public domain
+image_source: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Party_with_no_cake.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

@@ -7,7 +7,7 @@ dek_zh: 全站术语索引：概念、缩写、跨平台别名，按字母排序
 dek_en: 'A site-wide term index: concepts, abbreviations, cross-platform aliases, alphabetically sorted, backlinked to entry pages.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

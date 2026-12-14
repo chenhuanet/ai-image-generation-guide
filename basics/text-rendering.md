@@ -8,6 +8,10 @@ dek_en: The model's ability to write text in images; weak in SD1.5, medium in SD
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-text-rendering.jpg
+image_alt_zh: "File:Latest Rendering of the E-ELT.jpg"
+image_credit_zh: Swinburne Astronomy Productions/ESO · CC BY 4.0
+image_source: "https://upload.wikimedia.org/wikipedia/commons/1/14/Latest_Rendering_of_the_E-ELT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

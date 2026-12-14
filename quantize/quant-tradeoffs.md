@@ -7,7 +7,7 @@ dek_zh: 每降一档精度损失什么：细节、色彩、结构、文字；什
 dek_en: 'What each precision step loses: detail, colour, structure, text; when quantisation is worth it.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

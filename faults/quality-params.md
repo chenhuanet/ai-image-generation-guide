@@ -7,7 +7,7 @@ dek_zh: 糊、噪点、过饱和、伪影：CFG/步数/采样器/分辨率的参
 dek_en: 'Blurry, noisy, oversaturated, artefacts: parameter-level fixes via CFG/steps/sampler/resolution.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

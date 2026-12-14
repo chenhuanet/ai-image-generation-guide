@@ -7,7 +7,7 @@ dek_zh: 从「图不对」到「修哪里」：按症状分支的定位流程。
 dek_en: 'From "the image is wrong" to "what to fix": a symptom-branch location flow.'
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 

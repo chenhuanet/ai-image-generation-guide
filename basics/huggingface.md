@@ -8,6 +8,10 @@ dek_en: 'The de-facto standard repo for open models: model cards, licences, data
 date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
+image: /assets/img/basics-huggingface.jpg
+image_alt_zh: "File:Human–canine friendship - girl hugging her dog tightly"
+image_credit_zh: Basile Morin · CC BY-SA 4.0
+image_source: "https://upload.wikimedia.org/wikipedia/commons/9/99/Human%E2%80%93canine_friendship_-_girl_hugging_her_dog_tightly_at_golden_hour_in_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
 commercial_ok: true
 ---
 

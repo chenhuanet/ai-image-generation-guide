@@ -7,7 +7,7 @@ dek_zh: SD.Next 是 A1111 的多后端分支；Draw Things 是苹果生态的本
 dek_en: SD.Next is a multi-backend A1111 branch; Draw Things is the Apple-ecosystem local image app (Mac/iPhone/iPad).
 date: '2026-12-14'
 license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
+license_url: "https://creativecommons.org/licenses/by/4.0/"
 commercial_ok: true
 ---
 
