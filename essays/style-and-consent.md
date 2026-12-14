@@ -7,7 +7,9 @@ dek_zh: “学习风格”与“冒名生产”之间有一条可操作的线：
 dek_en: 'Between learning a style and producing under someone''s name there is an
   operational line: attribution, market substitution and recognisability.'
 date: '2026-12-02'
-license: CC BY-NC 4.0
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+commercial_ok: true
 ---
 
 ## 中文

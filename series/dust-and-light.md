@@ -9,7 +9,9 @@ dek_en: Six still lifes about surface, covering and light; all AI-generated, kep
 year: 2026
 count: 6
 cover: light-dust
-license: CC BY-NC 4.0
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+commercial_ok: true
 ---
 
 ## 中文

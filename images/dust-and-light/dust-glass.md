@@ -12,9 +12,14 @@ alt_en: A dusted pane of glass leaning on an old wooden bench, warm light raking
   the left
 model: Seedream
 model_version: 2026-12 接口版本
-dimensions: 1024 × 1280
-license: CC BY-NC 4.0
-rights_status: AI 生成 · 非历史记录
+dimensions: 1373 × 1717
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+commercial_ok: true
+tier: L1
+rights_status_detail: CC-BY
+usage_code: U2
+rights_status: AI 生成 · 项目原创
 prompt_zh: 大幅面静物摄影，一块蒙尘的玻璃斜靠在旧木台上，尘埃在低角度暖光中可见，背景是深灰墙面，克制的博物馆式布光，细节清晰，无文字，无人物，4:5 竖构图
 prompt_en: large-format still life, a dusted pane of glass leaning against an old
   wooden bench, dust visible in low warm side light, deep grey wall behind, restrained

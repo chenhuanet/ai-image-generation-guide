@@ -13,11 +13,13 @@ prompt_en: large-format still life, a section of peeling plaster with a fine cra
 negative_zh: 文字、水印、人物、手、过锐、HDR、暖色滤镜、装饰花纹
 negative_en: text, watermark, people, hands, oversharpening, HDR, warm filter, ornamental
   pattern
-size: 1024 × 1280
+size: 1373 × 1717
 seed: 未回传
 steps: 接口默认
 sampler: 接口默认
-license: CC BY-NC 4.0
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+commercial_ok: true
 created: '2026-12-02'
 reproducibility: 部分：seed 与采样器未由接口回传
 ---

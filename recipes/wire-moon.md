@@ -13,11 +13,13 @@ prompt_en: large-format still life, a thin steel ring standing on a pale plaster
 negative_zh: 文字、水印、人物、手、完美圆环、金属镜面、漂浮、复杂背景、彩色光
 negative_en: text, watermark, people, hands, perfect circle, mirror metal, floating,
   busy background, coloured light
-size: 1024 × 1280
+size: 1373 × 1717
 seed: 未回传
 steps: 接口默认
 sampler: 接口默认
-license: CC BY-NC 4.0
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+commercial_ok: true
 created: '2026-12-02'
 reproducibility: 部分：seed 与采样器未由接口回传
 ---

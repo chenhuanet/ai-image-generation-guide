@@ -7,7 +7,9 @@ dek_zh: 标注不是脚注，而是作品的一部分；不标注的 AI 图会�
 dek_en: A label is not a footnote but part of the work; unlabelled AI images contaminate
   the historical record.
 date: '2026-12-02'
-license: CC BY-NC 4.0
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+commercial_ok: true
 ---
 
 ## 中文

@@ -8,7 +8,9 @@ dek_en: 'From the phrase “a rain window at night” to an inspectable image: c
   failures and reasons for keeping it.'
 year: 2026
 created: '2026-12-02'
-license: CC BY-NC 4.0
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+commercial_ok: true
 ---
 
 ## 中文

@@ -11,9 +11,14 @@ alt_zh: 烟灰色玻璃斜靠在黑色铁块上，表面有薄尘
 alt_en: A smoked glass pane leaning on a black iron block, a thin layer of dust
 model: Seedream
 model_version: 2026-12 接口版本
-dimensions: 1024 × 1280
-license: CC BY-NC 4.0
-rights_status: AI 生成 · 非历史记录
+dimensions: 1373 × 1717
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+commercial_ok: true
+tier: L1
+rights_status_detail: CC-BY
+usage_code: U2
+rights_status: AI 生成 · 项目原创
 prompt_zh: 大幅面静物摄影，一块烟灰色玻璃斜靠在黑色铁块上，玻璃边缘有厚度，表面有薄尘，右侧冷光，背景是湿黑的墙，安静，无文字，无水印，无人物，无手，4:5
   竖构图
 prompt_en: large-format still life, a smoked glass pane leaning against a black iron

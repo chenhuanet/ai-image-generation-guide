@@ -11,9 +11,14 @@ alt_zh: 剥落的灰泥墙面前立着一根细黄铜杆，斜阳投下长影
 alt_en: A thin brass rod standing before peeling plaster, long shadow in raking sun
 model: Seedream
 model_version: 2026-12 接口版本
-dimensions: 1024 × 1280
-license: CC BY-NC 4.0
-rights_status: AI 生成 · 非历史记录
+dimensions: 1373 × 1717
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+commercial_ok: true
+tier: L1
+rights_status_detail: CC-BY
+usage_code: U2
+rights_status: AI 生成 · 项目原创
 prompt_zh: 大幅面静物摄影，剥落的灰泥墙面局部，一道细裂缝穿过画面，前面立着一根黄铜细杆，斜射日光切出清楚的阴影，低饱和灰褐色，无文字，无人物，4:5 竖构图
 prompt_en: large-format still life, a section of peeling plaster with a fine crack
   running across, a thin brass rod standing in front, raking sunlight cutting a clear

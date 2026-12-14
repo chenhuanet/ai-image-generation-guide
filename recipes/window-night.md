@@ -15,11 +15,13 @@ prompt_en: large-format still life, a rain-streaked window in a dark room, a sin
 negative_zh: 文字、水印、人物、手、霓虹色、城市车流、过曝窗、复杂室内、电影感雾光
 negative_en: text, watermark, people, hands, neon colour, traffic, blown window, busy
   interior, cinematic haze
-size: 1024 × 1280
+size: 1373 × 1717
 seed: 未回传
 steps: 接口默认
 sampler: 接口默认
-license: CC BY-NC 4.0
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+commercial_ok: true
 created: '2026-12-02'
 reproducibility: 部分：seed 与采样器未由接口回传
 ---

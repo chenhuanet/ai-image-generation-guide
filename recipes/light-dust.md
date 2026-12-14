@@ -13,11 +13,13 @@ prompt_en: large-format still life, a shaft of light entering a dark room from a
 negative_zh: 文字、水印、人物、手、体积光插件感、过曝窗、彩色光束、家具杂物
 negative_en: text, watermark, people, hands, fake volumetric-light plug-in look, blown
   window, coloured beam, furniture clutter
-size: 1024 × 1280
+size: 1373 × 1717
 seed: 未回传
 steps: 接口默认
 sampler: 接口默认
-license: CC BY-NC 4.0
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+commercial_ok: true
 created: '2026-12-02'
 reproducibility: 部分：seed 与采样器未由接口回传
 ---

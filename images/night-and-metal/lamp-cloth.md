@@ -11,9 +11,14 @@ alt_zh: 熄灭的黄铜油灯被黑色亚麻布半遮住
 alt_en: An extinguished brass oil lamp half-covered by black linen
 model: Seedream
 model_version: 2026-12 接口版本
-dimensions: 1024 × 1280
-license: CC BY-NC 4.0
-rights_status: AI 生成 · 非历史记录
+dimensions: 1373 × 1717
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+commercial_ok: true
+tier: L1
+rights_status_detail: CC-BY
+usage_code: U2
+rights_status: AI 生成 · 项目原创
 prompt_zh: 大幅面静物摄影，一盏熄灭的黄铜油灯被黑色亚麻布半遮住，布褶柔和，灯罩有轻微氧化，左侧低照度暖光，深褐背景，无文字，无水印，无人物，无手，4:5
   竖构图
 prompt_en: large-format still life, an extinguished brass oil lamp half-covered by

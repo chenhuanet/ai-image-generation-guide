@@ -12,9 +12,14 @@ alt_en: Folded off-white paper weighed down by a rusty iron block, side light fr
   upper left
 model: Seedream
 model_version: 2026-12 接口版本
-dimensions: 1024 × 1280
-license: CC BY-NC 4.0
-rights_status: AI 生成 · 非历史记录
+dimensions: 1373 × 1717
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+commercial_ok: true
+tier: L1
+rights_status_detail: CC-BY
+usage_code: U2
+rights_status: AI 生成 · 项目原创
 prompt_zh: 大幅面静物摄影，折叠的米白色纸张压着一块生锈铁块，纸边有细微毛纤维，侧光来自左上方，深褐色背景，安静的档案感，无文字，无人物，4:5 竖构图
 prompt_en: large-format still life, folded off-white paper weighed down by a rusty
   iron block, fine paper fibres at the torn edge, side light from upper left, deep

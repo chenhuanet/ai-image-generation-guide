@@ -11,9 +11,14 @@ alt_zh: 细钢线圈立在浅色石膏球上，下面是深色石板
 alt_en: A thin steel ring standing on a pale plaster sphere above dark slate
 model: Seedream
 model_version: 2026-12 接口版本
-dimensions: 1024 × 1280
-license: CC BY-NC 4.0
-rights_status: AI 生成 · 非历史记录
+dimensions: 1373 × 1717
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+commercial_ok: true
+tier: L1
+rights_status_detail: CC-BY
+usage_code: U2
+rights_status: AI 生成 · 项目原创
 prompt_zh: 大幅面静物摄影，一个细钢线圈立在浅色石膏球上，下面是一块深色石板，冷光从右后方来，线影落在球面，极简，无文字，无水印，无人物，无手，4:5 竖构图
 prompt_en: large-format still life, a thin steel ring standing on a pale plaster sphere,
   dark slate below, cold light from rear right, the ring shadow falling across the

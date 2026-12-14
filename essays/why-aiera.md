@@ -7,7 +7,9 @@ dek_zh: 把生成图混进历史记录，短期好看，长期会毁掉索引的
 dek_en: Mixing generated images into historical records looks good now and destroys
   the index's credibility later.
 date: '2026-12-02'
-license: CC BY-NC 4.0
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+commercial_ok: true
 ---
 
 ## 中文

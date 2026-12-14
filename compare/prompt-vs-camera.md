@@ -7,7 +7,9 @@ dek_zh: 用摄影术语写提示词，能得到更可控的光线与空间；但
 dek_en: Photographic terms make prompts more controllable in light and space; they
   do not make the image a photograph.
 date: '2026-12-02'
-license: CC BY-NC 4.0
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+commercial_ok: true
 ---
 
 ## 中文

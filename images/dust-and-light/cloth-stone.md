@@ -11,9 +11,14 @@ alt_zh: 深灰石头被旧亚麻布半遮住，布褶在低照度下形成柔影
 alt_en: A dark grey stone half-covered by old linen, soft folds in low light
 model: Seedream
 model_version: 2026-12 接口版本
-dimensions: 1024 × 1280
-license: CC BY-NC 4.0
-rights_status: AI 生成 · 非历史记录
+dimensions: 1373 × 1717
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+commercial_ok: true
+tier: L1
+rights_status_detail: CC-BY
+usage_code: U2
+rights_status: AI 生成 · 项目原创
 prompt_zh: 大幅面静物摄影，一块深灰色石头被一块旧亚麻布半遮住，布褶形成柔和阴影，背景是暖灰色墙面，低照度，细节丰富，无文字，无人物，4:5 竖构图
 prompt_en: large-format still life, a dark grey stone half-covered by old linen, soft
   shadows in the folds, warm grey wall behind, low light, rich detail, no text, no

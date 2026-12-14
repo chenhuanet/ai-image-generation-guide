@@ -11,9 +11,14 @@ alt_zh: 雨夜窗玻璃，窗外只有一盏冷白街灯
 alt_en: A rain-streaked window at night with a single cold streetlamp outside
 model: Seedream
 model_version: 2026-12 接口版本
-dimensions: 1024 × 1280
-license: CC BY-NC 4.0
-rights_status: AI 生成 · 非历史记录
+dimensions: 1373 × 1717
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+commercial_ok: true
+tier: L1
+rights_status_detail: CC-BY
+usage_code: U2
+rights_status: AI 生成 · 项目原创
 prompt_zh: 大幅面静物摄影，黑暗房间里一扇被雨水打湿的窗户，窗外只有一盏冷白街灯，窗台空着，室内几乎全黑，玻璃上的水痕清楚，单一光源，克制的博物馆式布光，细节清晰，无文字，无水印，无人物，无手，4:5
   竖构图
 prompt_en: large-format still life, a rain-streaked window in a dark room, a single

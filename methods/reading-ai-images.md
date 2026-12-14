@@ -7,7 +7,9 @@ dek_zh: 从边缘、接触、反射、重复与文字五个位置入手，比“
 dek_en: 'Check edges, contact, reflection, repetition and text: more reliable than
   asking whether it looks like a photograph.'
 date: '2026-12-02'
-license: CC BY-NC 4.0
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+commercial_ok: true
 ---
 
 ## 中文
