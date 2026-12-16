@@ -1,0 +1,80 @@
+{
+  "title_zh": "AI 画图课程",
+  "title_en": "The AI Image Course",
+  "intro_zh": "从零基础到独立生产的系统课程。九个阶段循序渐进：先认识 AI 画图是怎么工作的，再学会出图、写好提示词、控制参数、看懂模型与工具、在本地搭起工作流、训练自己的 LoRA、把生产与合规做对，最后能独立排错并交付一套完整作品。每课都有练习与自检，阶段末有阶段练习，全课末有结业项目。",
+  "intro_en": "A systematic course from zero to production. Nine stages, step by step: understand how AI image models work, then learn to generate, write prompts, control parameters, understand models and tools, build a local workflow, train your own LoRA, get production and compliance right, and finally troubleshoot on your own and deliver a complete set of work. Every lesson has exercises and a self-check; each stage ends with a practice lesson, and the course ends with a capstone project.",
+  "stages": [
+    {
+      "n": 1,
+      "title_zh": "认识 AI 画图",
+      "title_en": "Understanding AI Image Generation",
+      "goal_zh": "说清 AI 生图是什么、一张图是怎么生成的、模型怎么分类；知道这门课怎么学。",
+      "goal_en": "Explain what AI image generation is, how one image is produced and how models are categorised; know how to study this course.",
+      "lessons": 5
+    },
+    {
+      "n": 2,
+      "title_zh": "起步：出好第一张图",
+      "title_en": "Getting Started: Your First Good Image",
+      "goal_zh": "在网页平台完成「写提示词 → 出图 → 判断 → 改一轮」的闭环三次，建立看图与复盘的习惯。",
+      "goal_en": "Run the prompt → generate → judge → revise loop three times on a web platform, and build the habit of reading and reviewing results.",
+      "lessons": 6
+    },
+    {
+      "n": 3,
+      "title_zh": "提示词：把想法说清楚",
+      "title_en": "Prompts: Saying What You Mean",
+      "goal_zh": "用四层结构写提示词，掌握权重、负面词、平台参数、中文与文字渲染，建立可复用的提示词模板。",
+      "goal_en": "Write prompts with a four-layer structure; master weights, negative prompts, platform parameters, Chinese prompts and text rendering; build reusable prompt templates.",
+      "lessons": 13
+    },
+    {
+      "n": 4,
+      "title_zh": "参数与控制：从碰运气到可控",
+      "title_en": "Parameters and Control: From Luck to Control",
+      "goal_zh": "用种子、步数、CFG、采样器、图生图、局部重绘、扩图、ControlNet、IP-Adapter 把结果从碰运气变成可控。",
+      "goal_en": "Use seeds, steps, CFG, samplers, img2img, inpainting, outpainting, ControlNet and IP-Adapter to turn results from luck into control.",
+      "lessons": 12
+    },
+    {
+      "n": 5,
+      "title_zh": "模型与工具：看懂生态",
+      "title_en": "Models and Tools: Reading the Ecosystem",
+      "goal_zh": "分清 SD 系、Flux 系、闭源服务、国产模型四大阵营与相关组件，按任务、硬件、许可三个维度做选型。",
+      "goal_en": "Tell apart the SD, Flux, closed-service and domestic camps and their components; choose by task, hardware and licence.",
+      "lessons": 9
+    },
+    {
+      "n": 6,
+      "title_zh": "本地部署与工作流",
+      "title_en": "Local Deployment and Workflows",
+      "goal_zh": "在本机部署一套环境，用 ComfyUI 搭起从出图到放大的完整工作流，并会用批量与 API 调用。",
+      "goal_en": "Set up a local environment, build a full ComfyUI workflow from generation to upscaling, and use batching and the API.",
+      "lessons": 12
+    },
+    {
+      "n": 7,
+      "title_zh": "训练与定制",
+      "title_en": "Training and Customisation",
+      "goal_zh": "准备数据集、打标、设定触发词与参数，训练并调好一个可用的 LoRA，会判断过拟合与欠拟合。",
+      "goal_en": "Prepare a dataset, caption it, set trigger words and parameters, train and tune a usable LoRA, and tell overfitting from underfitting.",
+      "lessons": 10
+    },
+    {
+      "n": 8,
+      "title_zh": "生产、自动化与合规",
+      "title_en": "Production, Automation and Compliance",
+      "goal_zh": "做一致性角色与系列化生产，用模板与 Agent 提效，发布前完成合规自查。",
+      "goal_en": "Produce consistent characters and series, speed up with templates and agents, and run a compliance self-check before publishing.",
+      "lessons": 10
+    },
+    {
+      "n": 9,
+      "title_zh": "排错、精进与结业",
+      "title_en": "Troubleshooting, Mastery and Capstone",
+      "goal_zh": "按决策树排查九类故障，建立自己的质量评估方法，完成结业项目并交付一套完整作品。",
+      "goal_en": "Diagnose nine fault classes with the decision tree, build your own quality rubric, complete the capstone and deliver a complete set of work.",
+      "lessons": 12
+    }
+  ]
+}
