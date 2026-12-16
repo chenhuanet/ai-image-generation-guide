@@ -3,9 +3,10 @@ id: zero-to-first-image
 kind: path
 title_zh: 零基础到第一张图
 title_en: From Zero to First Image
-dek_zh: 不装软件、不买显卡，用网页服务把「提示词 → 出图 → 判断」这个循环跑通三次。
+dek_zh: 不装软件、不买显卡，用网页服务把「提示词 → 出图 → 判断 → 改一层」这个循环跑通三次。
 dek_en: 'No install, no GPU: run the prompt-to-image-to-judgment loop three times using web services.'
-date: '2026-12-14'
+lessons: [s1-01-what-is-ai-image, s1-02-how-an-image-is-made, s1-03-what-models-understand, s1-04-model-families, s1-05-how-to-learn-this-course, s2-01-choose-platform, s2-02-first-prompt, s2-03-read-and-review, s2-04-iterate-one-layer, s2-05-ratio-resolution-composition, s2-06-stage-practice-three-loops, s3-01-four-layer-structure, s3-02-subject-description, s3-03-setting-and-composition, s3-04-light-and-color, s3-05-style-words, s4-01-seed-reproducibility, s4-02-steps-sampler, s4-03-cfg-guidance, s4-04-size-resolution]
+date: '2026-12-16'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/learn-zero-to-first-image.jpg
@@ -18,39 +19,21 @@ commercial_ok: true
 ## 中文
 
 ### 这条路解决什么问题
-新手最常见的卡点不是工具难用，而是不知道「好图」是怎么被提示词与参数一点点约束出来的。这条路用网页服务把循环跑通：写提示词 → 出图 → 看哪里不对 → 改提示词或参数 → 再出图。跑通三次，你就理解了「控制」这件事的全部含义。
+新手最常见的卡点不是工具难用，而是不知道「好图」是怎么被提示词一点点约束出来的。这条路按课程顺序走：先用第 1 阶段 5 课弄清 AI 画图是什么、能做什么，再用第 2 阶段 6 课在网页服务上把「写 → 出 → 判 → 改一层」的闭环跑通三次，接着用第 3 阶段前 5 课把提示词固定成四层，最后用第 4 阶段前 4 课认识种子、步数、CFG 与尺寸对画面的影响。走完这条路，你能在出图前预见到画面里有什么、光从哪来，并能用同一套结构改图。
 
-### 第一步：选一个网页服务
-选带「负面提示词」或至少支持「排除项」的在线服务，这样你能直观看到排除项的作用。国内可用即梦、豆包、通义万相的网页入口；不需要付费，先用免费额度。
+### 路线说明
+这是最短闭环：先出图，再谈控制。每一课都配动手练习，按顺序学比跳着学更稳；第 2 阶段的两次「阶段练习」是检查点，没做完不要急着往后跳。
 
-### 第二步：写第一条提示词
-不要写「好看的风景」，要写具体物件与光线：「清晨的湖面，薄雾，右侧低角度暖光，远处有山，冷色水面与暖色天空对比」。提示词写「画面里有什么」，不写「氛围」。
-
-### 第三步：看结果
-对照提示词逐项检查：物件都在吗？光的方向对吗？颜色对比出现了吗？把「不对」的项记下来——这一步是这条路的核心，出图不是目的，判断才是。
-
-### 第四步：改一轮
-针对不对的项改提示词：缺物件就补，光不对就改光源描述，颜色不对就写具体色名。不要整段重写，只改那一层。再出一次图。
-
-### 判断标准
-连续三条提示词都能在出图前预见到「画面里有什么、光从哪来」，你就过了这一关。进入下一站：理解参数。
+### 不覆盖什么
+这条路不涉及图生图与局部重绘、ControlNet 与参考图、本地部署、LoRA 训练和商用合规判断——这些分别在第 4 阶段后半段与第 5–8 阶段。也不要求付费订阅，全程用网页服务即可完成。
 
 ## English
 
 ### What this path fixes
-The common beginner block is not tool difficulty but not knowing how a good image is constrained step by step by prompts and parameters. This path runs the loop with a web service: write a prompt, generate, check what is wrong, change the prompt or parameter, generate again. Run it three times and you understand what "control" means.
+The common beginner block is not tool difficulty but not knowing how a good image is constrained step by step by prompts. This route follows the course order: 5 lessons of Stage 1 on what AI image generation is and can do, 6 lessons of Stage 2 that run the write → generate → judge → change-one-layer loop three times on web services, 5 lessons of Stage 3 that fix the prompt into a four-layer structure, and 4 lessons of Stage 4 on seeds, steps, CFG and size. By the end you can predict what is in the frame and where the light comes from before generating, and edit images within the same structure.
 
-### Step one: pick a web service
-Choose an online service with a negative prompt or at least exclusion support, so you can see exclusions work directly. Domestic options include Jimeng, Doubao and Tongyi Wanxiang web entrances. Use the free tier first.
+### How the route is built
+This is the shortest loop: make images first, talk about control later. Every lesson has a hands-on practice; following the order is steadier than skipping. The two stage-practice lessons in Stage 2 are checkpoints — finish them before moving on.
 
-### Step two: write the first prompt
-Do not write "nice landscape"; write concrete objects and light: "morning lake surface, thin mist, low warm light from the right, distant mountains, cool water against warm sky". Describe what is in the frame, not the mood.
-
-### Step three: look at the result
-Check the image against the prompt item by item: are the objects there? Is the light direction right? Did the colour contrast appear? Write down the failures — this is the core of the path; generation is not the goal, judgment is.
-
-### Step four: revise once
-Fix the failing items: add missing objects, correct the light description, name colours explicitly. Do not rewrite the whole prompt; change that layer only. Generate again.
-
-### Checkpoint
-If you can predict "what is in the frame and where the light comes from" before generating, three prompts in a row, you pass. Next stop: parameters.
+### What this route does not cover
+Img2img and inpainting, ControlNet and reference images, local deployment, LoRA training and commercial compliance are not covered here — they belong to the second half of Stage 4 and to Stages 5–8. No paid subscription is required; web services are enough throughout.

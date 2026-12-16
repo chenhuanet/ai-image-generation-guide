@@ -3,9 +3,10 @@ id: comfyui-workflow
 kind: path
 title_zh: ComfyUI 工作流
 title_en: ComfyUI Workflow
-dek_zh: 把节点图看懂：从模型加载到采样输出，理解每个节点在管什么。
-dek_en: 'Read the node graph: from model loading to sampling output, know what each node controls.'
-date: '2026-12-14'
+dek_zh: 从节点图的第一个工作流开始，把参考图、ControlNet、局部重绘、放大与批量串成可复用的工作流。
+dek_en: Start from the first node graph and string reference images, ControlNet, inpainting, upscaling and batching into reusable workflows.
+lessons: [s2-01-choose-platform, s4-05-img2img-denoise, s4-07-controlnet, s6-07-webui-tools, s6-08-comfyui-basics, s6-09-comfyui-advanced, s6-10-api-automation, s8-03-batch-production, s8-05-comfyui-mcp]
+date: '2026-12-16'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/learn-comfyui-workflow.jpg
@@ -18,45 +19,21 @@ commercial_ok: true
 ## 中文
 
 ### 这条路解决什么问题
-ComfyUI 的界面是一张节点图，新手常被节点数量吓退，却看不懂每张图在管什么。这条路把节点图拆成五段：输入 → 模型 → 条件 → 采样 → 输出，看懂这五段就能自定义工作流。
+ComfyUI 的价值在于「把流程画出来，然后一遍遍复用」。这条路不按软件功能逐条讲，而按**工作流任务**串起来：先把图生图与 ControlNet 弄懂，再认识 WebUI 系工具与 ComfyUI 的节点图，然后把控制、放大与批量接进工作流，最后用 API 自动提交，并让 Agent 通过 MCP 协作。适合已经能读写提示词、想提高可控性与复用效率的人。
 
-### 第一段：输入
-加载提示词（正向/负向）与可选参考图。输入节点决定「你要什么」，与模型无关。
+### 路线说明
+从第 2 阶段选平台开始，接着是第 4 阶段的图生图与重绘幅度（4-5）、ControlNet（4-7）；然后进入第 6 阶段的 WebUI 系工具（6-7）、ComfyUI 入门（6-8）、ComfyUI 进阶（6-9）与 API 访问（6-10）；最后是第 8 阶段的批量生产（8-3）与 ComfyUI MCP 协作（8-5）。建议每学一个节点，就把上一次的工作流另存为新版本，形成自己的「工作流库」。
 
-### 第二段：模型
-加载主模型（checkpoint）与可选的 LoRA、VAE。模型节点决定「用什么生成」，是画质与风格的源头。
-
-### 第三段：条件
-把提示词编码成模型能理解的张量（文本编码器节点），可选加 ControlNet、IP-Adapter 等条件节点。条件节点决定「在生成时额外约束什么」。
-
-### 第四段：采样
-采样器节点是核心：选采样算法、步数、CFG、去噪强度（img2img 时）。这一段的参数决定「怎么生成」。
-
-### 第五段：输出
-解码（latent → 像素）、保存或预览。输出节点决定「结果长什么样、存到哪」。
-
-### 判断标准
-给你一张陌生工作流截图，能说出每段用了什么节点、缺什么。能自己搭一条「文生图 + 一张参考图」的最简工作流，你就过了这一关。
+### 不覆盖什么
+这条路不从头教安装、环境与硬件（在「本地部署」路线里），不教模型训练，也不涉及商用合规自查（见「商用生产」路线）。
 
 ## English
 
 ### What this path fixes
-ComfyUI's interface is a node graph that intimidates beginners, but most cannot tell what each graph controls. This path splits the graph into five stages: input → model → conditioning → sampling → output. Understand these five and you can customise workflows.
+The value of ComfyUI is "draw the process once, reuse it many times". This route is organised by **workflow task**: understand img2img and ControlNet first, then WebUI-family tools and ComfyUI's node graph, then wire control, upscaling and batching into workflows, submit jobs via the API, and collaborate with agents through MCP. It suits people who can already read and write prompts and want more control and reuse.
 
-### Stage one: input
-Load prompts (positive/negative) and optional reference images. Input nodes decide "what you want", independent of the model.
+### How the route is built
+Starting from Stage 2's platform choice, it adds Stage 4's img2img and denoise strength (4-5) and ControlNet (4-7); then Stage 6's WebUI-family tools (6-7), ComfyUI basics (6-8), ComfyUI advanced (6-9) and API access (6-10); and ends with Stage 8's batch production (8-3) and ComfyUI MCP collaboration (8-5). For every node you learn, save the workflow as a new version — that is how your own workflow library forms.
 
-### Stage two: model
-Load the main checkpoint and optional LoRA/VAE. Model nodes decide "what generates", the source of quality and style.
-
-### Stage three: conditioning
-Encode the prompt into tensors the model understands (text encoder nodes); optionally add ControlNet, IP-Adapter and other conditioning nodes. Conditioning nodes decide "what extra constraint is applied during generation".
-
-### Stage four: sampling
-The sampler node is the core: choose the algorithm, steps, CFG, denoise strength (for img2img). This stage's parameters decide "how it generates".
-
-### Stage five: output
-Decode (latent to pixels), save or preview. Output nodes decide "what the result looks like and where it goes".
-
-### Checkpoint
-Given a screenshot of an unfamiliar workflow, name what each stage uses and what is missing. Build a minimal "text-to-image plus one reference image" workflow yourself — you pass.
+### What this route does not cover
+It does not teach installation, environment and hardware from scratch (see "Local deployment"), does not teach training, and does not cover the commercial compliance checklist (see "Commercial use").

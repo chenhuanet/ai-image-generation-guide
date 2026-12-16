@@ -3,9 +3,10 @@ id: local-deployment
 kind: path
 title_zh: 本地部署入门
 title_en: Local Deployment
-dek_zh: 判断你的硬件能跑什么模型，装好环境，让第一张图在本地生成。
-dek_en: Match your hardware to models, set up the environment, and generate the first image locally.
-date: '2026-12-14'
+dek_zh: 判断自己该不该本地部署，选硬件、装环境、跑通第一张本地图，再认识模型文件、显存与推理优化。
+dek_en: Decide whether local deployment suits you, choose hardware, set up the environment, make a first local image, then learn model files, VRAM and inference optimisation.
+lessons: [s1-04-model-families, s4-01-seed-reproducibility, s4-02-steps-sampler, s4-03-cfg-guidance, s4-04-size-resolution, s4-05-img2img-denoise, s5-01-sd-family, s5-02-flux-family, s5-06-model-files, s6-01-hardware-vram, s6-02-environment-setup, s6-03-install-paths, s6-04-quantization, s6-05-inference-acceleration, s6-06-deploy-troubleshooting, s6-07-webui-tools, s6-08-comfyui-basics, s6-09-comfyui-advanced, s6-10-api-automation, s6-11-tool-choice, s6-12-stage-practice-local-workflow, s9-01-troubleshooting-method]
+date: '2026-12-16'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/learn-local-deployment.jpg
@@ -18,39 +19,21 @@ commercial_ok: true
 ## 中文
 
 ### 这条路解决什么问题
-云端服务有排队、配额与风格限制；本地部署让你拿到完全控制权，但门槛在硬件与环境。这条路先把「你的显卡能跑什么」讲清楚，再走安装与首图。
+网页服务够用的时候，为什么还要本地部署？因为本地能离线、能装任意模型与 LoRA、能精确控制参数、能批量跑工作流。但本地部署也有硬件门槛、安装坑与维护成本。这条路先帮你补上参数基础、认识模型家族，再判断「该不该本地」，然后一步步装好、量化加速、排查故障，最后跑通一条本地工作流。**不鼓励为了跟风而部署**：第 6 阶段第 1 课会先给出硬件与需求判断表。
 
-### 第一步：看硬件
-先看显存，再看架构。显存决定能装下多大的模型与多高的分辨率；架构决定能不能跑（NVIDIA CUDA 生态最完整，AMD 与 Apple 各有路径，Intel 有专门的优化栈）。查你的显卡型号，对照显存-模型大小速查表（见「本地部署」板块）。
+### 路线说明
+先修第 1 阶段第 4 课「模型家族与形态」；接着是第 4 阶段前 5 课（种子、步数采样器、CFG、尺寸、图生图），把参数的因果搞清楚；然后是第 5 阶段的 SD 家族、Flux 家族与模型文件组件三课；主体是第 6 阶段全部 12 课：硬件显存、环境搭建、安装路径、量化、推理加速、部署排错、WebUI 系工具、ComfyUI 入门与进阶、API 自动化、工具选型与阶段练习；最后以第 9 阶段第 1 课排错方法论收束。
 
-### 第二步：选安装方式
-三条路：整合包（最简单，解压即用，适合 Windows 新手）、官方仓库（最灵活，适合想理解每一步的人）、云平台（不买硬件，按小时租 GPU，适合偶尔用）。新手先走整合包。
-
-### 第三步：装环境
-Python 版本、CUDA 版本、依赖冲突是本地部署最常见的三个坑。用整合包可以绕开大部分；走官方路线时按项目文档逐条装，不要混用不同版本的 PyTorch。
-
-### 第四步：跑第一张图
-加载一个基础模型，用与云端相同的提示词跑一次，对比云端结果。本地出图后，你的控制项多了：采样器、步数、CFG、种子、分辨率、批量。这一步是理解「参数」的起点。
-
-### 判断标准
-能在本地稳定出图、能改一个参数并说出预期变化，你就过了这一关。进入下一站：ComfyUI 工作流。
+### 不覆盖什么
+这条路不教 LoRA 训练（见「训练定制」路线），也不涉及商用授权与合规判断（见「商用生产」路线）；ComfyUI 只讲到入门与进阶工作流，不展开高级插件生态。
 
 ## English
 
 ### What this path fixes
-Cloud services have queues, quotas and style limits; local deployment gives full control but raises the hardware and environment bar. This path first explains "what your GPU can run", then installation and the first image.
+When web services are enough, why deploy locally? Because local gives you offline use, any model or LoRA, precise settings and batch workflows. But it also brings hardware thresholds, installation pitfalls and maintenance. This route first fills in the parameter basics and model families, then helps you decide *whether* to deploy, then walks through setup, quantisation, acceleration and troubleshooting, and finally a complete local workflow. **Do not deploy just to follow the crowd**: Lesson 1 of Stage 6 opens with a hardware and needs check.
 
-### Step one: check hardware
-Check VRAM first, then architecture. VRAM decides which model sizes and resolutions fit; architecture decides whether it runs (NVIDIA CUDA is the most complete ecosystem; AMD and Apple have paths; Intel has a dedicated optimization stack). Look up your GPU model against the VRAM-model size table (see the Deployment section).
+### How the route is built
+Prerequisite: Stage 1 Lesson 4 "Model families and forms". Then the first five lessons of Stage 4 (seed, steps and samplers, CFG, size, img2img) to make cause and effect clear; then Stage 5's SD family, Flux family and model files and components; the core is all 12 lessons of Stage 6: hardware and VRAM, environment, install paths, quantisation, inference acceleration, deployment troubleshooting, WebUI-family tools, ComfyUI basics and advanced, API automation, tool choice and stage practice; it closes with Stage 9 Lesson 1 on troubleshooting method.
 
-### Step two: pick an install path
-Three options: a bundled package (easiest, unzip and run, good for Windows beginners), the official repo (most flexible, good for understanding each step), or cloud (rent GPUs by the hour, good for occasional use). Beginners start with the bundle.
-
-### Step three: set up the environment
-Python version, CUDA version and dependency conflicts are the three most common traps. Bundles avoid most of them; on the official route follow the project docs step by step and never mix PyTorch versions.
-
-### Step four: run the first image
-Load a base model, run the same prompt as on the cloud, and compare. After local generation you gain controls: sampler, steps, CFG, seed, resolution, batch. This is where understanding parameters begins.
-
-### Checkpoint
-Generate stably on local hardware and change one parameter while predicting the effect — you pass. Next stop: ComfyUI workflows.
+### What this route does not cover
+It does not teach LoRA training (see "LoRA training"), nor commercial licensing and compliance (see "Commercial use"); ComfyUI goes as far as basics and advanced workflows, not the wider plug-in ecosystem.

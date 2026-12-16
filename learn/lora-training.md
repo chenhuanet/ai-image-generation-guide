@@ -3,9 +3,10 @@ id: lora-training
 kind: path
 title_zh: LoRA 训练入门
 title_en: LoRA Training
-dek_zh: 从数据集到出图：理解「教模型认一个新东西」的完整链路。
-dek_en: 'From dataset to image: understand the full chain of teaching a model something new.'
-date: '2026-12-14'
+dek_zh: 从参考图与数据集开始，理解 LoRA 是什么，亲手准备素材、打标、训练、测试，并学会判断过拟合与失败。
+dek_en: Start from reference images and datasets, understand what LoRA is, prepare data, caption, train and test, and learn to judge overfitting and failure.
+lessons: [s4-08-ip-adapter-reference, s4-09-character-consistency, s5-01-sd-family, s5-02-flux-family, s5-06-model-files, s7-01-training-overview, s7-02-dataset-prep, s7-03-captioning, s7-04-trigger-word, s7-05-training-tools, s7-06-training-params, s7-07-overfitting, s7-08-lora-stacking, s7-09-training-failures, s7-10-stage-practice-lora, s8-01-character-consistency, s8-02-style-brand]
+date: '2026-12-16'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/learn-lora-training.jpg
@@ -18,45 +19,21 @@ commercial_ok: true
 ## 中文
 
 ### 这条路解决什么问题
-LoRA 是把「模型不认识的物体/风格/人物」教给它的轻量方法。这条路不讲调参玄学，讲链路：准备数据 → 打标 → 训练 → 验证 → 部署，每一步知道在做什么、做错会怎样。
+想要模型稳定画出「同一个人」「同一种画风」「同一种产品」，只靠提示词往往不够。LoRA 是一种轻量微调方法：用十几到几十张图，教模型学会一个新概念或风格。这条路先建立参考图与角色一致性的基础，认识模型家族与模型文件，再走完第 7 阶段的完整训练流程：训练方式总览、数据集、打标、触发词、训练工具、参数与流程、过拟合、多 LoRA 叠加、失败排查与阶段练习，最后接上系列化生产与品牌风格统一。
 
-### 第一步：准备数据集
-角色 20–50 张、风格 50–200 张是常见起点。图片要干净：主体清楚、背景不过度干扰、无水印。同一角色的图要覆盖不同角度与光照，否则模型只记住一张脸。
+### 路线说明
+先修：第 4 阶段的 IP-Adapter/参考图（4-8）与角色一致性入门（4-9），第 5 阶段的 SD 家族（5-1）、Flux 家族（5-2）与模型文件组件（5-6）。主体是第 7 阶段全部 10 课；之后是第 8 阶段的角色一致性与系列化生产（8-1）与风格统一（8-2）。训练是**数据与判断问题多于参数问题**：这条路反复强调数据集质量、打标一致性与测试集设计，而不是背参数表。
 
-### 第二步：打标
-给每张图写标签（caption），标签决定模型把什么当「要学的特征」。训练时不写进标签的词，模型会把它当作特征学走（比如角色的固定发型）；写进标签的词，模型会把它当作变量（比如背景）。
-
-### 第三步：训练
-设步数、学习率、批量。新手用工具默认值起步即可；步数过多会过拟合（图片开始「烤焦」，只能复现训练图）。训练中断点看 loss 曲线与样图。
-
-### 第四步：验证
-用训练标签组合出图：换背景、换角度、换光照。如果只能复现训练集里的图，说明过拟合；如果完全不像，说明欠拟合或数据不足。
-
-### 第五步：部署
-把训练好的 LoRA 放进模型目录，在生成时加载，调权重（常见 0.6–0.8）与触发词。
-
-### 判断标准
-能解释「标签里写与不写，模型行为有什么差别」，并能诊断一张失败样图是过拟合还是欠拟合，你就过了这一关。
+### 不覆盖什么
+这条路不教 ComfyUI 工作流搭建（见「ComfyUI 工作流」路线），不涉及大型全量微调、不承诺任何硬件下的训练速度，也不替代法律意见。
 
 ## English
 
 ### What this path fixes
-LoRA is the lightweight method for teaching a model an object, style or person it does not know. This path skips parameter mysticism and covers the chain: prepare data → caption → train → validate → deploy, knowing what each step does and what goes wrong.
+To get a model to draw "the same person", "the same style" or "the same product" reliably, prompts alone often fail. LoRA is a lightweight fine-tuning method: a dozen to a few dozen images teach the model a new concept or style. This route first builds the foundations of reference images and character consistency, introduces model families and model files, then walks the full Stage 7 training flow: training methods overview, dataset, captioning, trigger words, training tools, parameters and pipeline, overfitting, multi-LoRA stacking, failure troubleshooting and stage practice, closing with series production and brand style consistency.
 
-### Step one: prepare the dataset
-20–50 images for a character, 50–200 for a style is a common start. Keep images clean: clear subject, non-distracting background, no watermarks. Cover different angles and lighting for one character, or the model memorises one face.
+### How the route is built
+Prerequisites: Stage 4's IP-Adapter / reference images (4-8) and introduction to character consistency (4-9), and Stage 5's SD family (5-1), Flux family (5-2) and model files and components (5-6). The core is all 10 lessons of Stage 7; then Stage 8's character consistency and series production (8-1) and style consistency (8-2). Training is **more a data-and-judgement problem than a settings problem**: the route stresses dataset quality, caption consistency and test-set design over memorising parameter tables.
 
-### Step two: caption
-Write labels for each image; labels decide what the model treats as "the feature to learn". Words not in the caption become the learned feature (the character's fixed hairstyle); words in the caption become variables (the background).
-
-### Step three: train
-Set steps, learning rate, batch. Beginners start with tool defaults; too many steps overfit (images "burn", reproducing only training images). Watch loss curves and samples.
-
-### Step four: validate
-Generate with training caption combinations: change background, angle, lighting. If only training images reproduce, you overfit; if nothing resembles the subject, you underfit or lack data.
-
-### Step five: deploy
-Put the trained LoRA in the models directory, load it at generation, tune weight (commonly 0.6–0.8) and trigger words.
-
-### Checkpoint
-Explain how captioned vs uncaptioned words change model behaviour, and diagnose whether a failed sample is overfitting or underfitting — you pass.
+### What this route does not cover
+It does not teach building ComfyUI workflows (see "ComfyUI workflow"), does not cover large-scale full fine-tuning, promises no training speed on any hardware, and is not a substitute for legal advice.
