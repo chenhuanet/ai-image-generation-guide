@@ -99,6 +99,18 @@ commercial_ok: true
 - OpenAI Platform · Image generation guide（A 级，官方文档）：https://platform.openai.com/docs/guides/image-generation
 - Midjourney Docs · Prompt basics（A 级，官方文档）：https://docs.midjourney.com/hc/en-us/articles/32023408776205-Prompt-Basics
 
+### 延伸讲解
+
+学习「自然语言、标签式与中文提示词：三种写法怎么选」前先写清需求：图片用于什么场景、想传达什么信息、画面主体和风格是什么、哪些元素不能出现。把目标拆成可以检查的条件，并准备参考图、草图或文字说明。需求越具体，后续生成与筛选越容易判断是否达标。
+
+### 延伸讲解
+
+理解「自然语言、标签式与中文提示词：三种写法怎么选」要拆开输入与输出：输入包括文字提示、参考图、蒙版和参数；模型根据训练数据与当前设置生成候选结果；输出只是符合描述的一种可能，而不是唯一正确答案。把每次生成看成实验，记录输入与结果，才能逐步建立可控性。
+
+### 延伸讲解
+
+「自然语言、标签式与中文提示词：三种写法怎么选」中的提示词应分层组织：先写主体与动作，再写场景与构图，接着写光线、色彩、材质和风格，最后列出不希望出现的元素。避免堆砌互相矛盾的词，也不要依赖夸大质量的空泛形容词；用具体可见的描述替代抽象评价。
+
 ## English
 
 ### What you will learn
@@ -157,3 +169,5 @@ Previous: 3-8 "Weights and syntax"; Next: 3-10 "Platform parameters: MJ paramete
 - Site entries "Natural-language prompts" and "Chinese prompts" (Grade B, method notes): /en/prompt/natural-language-prompts.html
 - OpenAI Platform · Image generation guide (Grade A, official docs): https://platform.openai.com/docs/guides/image-generation
 - Midjourney Docs · Prompt basics (Grade A, official docs): https://docs.midjourney.com/hc/en-us/articles/32023408776205-Prompt-Basics
+
+<!-- auto-expanded-20261217 -->

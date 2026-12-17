@@ -104,6 +104,18 @@ commercial_ok: true
 - 站内词条「提示词结构指南」「提示词迭代」「风格词」（B 级，方法整理）：/prompt/prompt-structure-guide.html
 - Midjourney Docs · Prompt basics（A 级，官方文档）：https://docs.midjourney.com/hc/en-us/articles/32023408776205-Prompt-Basics
 
+### 延伸讲解
+
+学习「阶段练习：四层改写对照」前先写清需求：图片用于什么场景、想传达什么信息、画面主体和风格是什么、哪些元素不能出现。把目标拆成可以检查的条件，并准备参考图、草图或文字说明。需求越具体，后续生成与筛选越容易判断是否达标。
+
+### 延伸讲解
+
+理解「阶段练习：四层改写对照」要拆开输入与输出：输入包括文字提示、参考图、蒙版和参数；模型根据训练数据与当前设置生成候选结果；输出只是符合描述的一种可能，而不是唯一正确答案。把每次生成看成实验，记录输入与结果，才能逐步建立可控性。
+
+### 延伸讲解
+
+「阶段练习：四层改写对照」中的提示词应分层组织：先写主体与动作，再写场景与构图，接着写光线、色彩、材质和风格，最后列出不希望出现的元素。避免堆砌互相矛盾的词，也不要依赖夸大质量的空泛形容词；用具体可见的描述替代抽象评价。
+
 ## English
 
 ### What you will learn
@@ -165,3 +177,5 @@ Previous: 3-12 "Prompt templates and a personal word bank"; Next: 4-1 "Img2img a
 - Site route "Prompt craft" (Grade B, method route): /en/learn/prompt-craft.html
 - Site entries "Prompt structure guide", "Prompt iteration", "Style words" (Grade B, method notes): /en/prompt/prompt-structure-guide.html
 - Midjourney Docs · Prompt basics (Grade A, official docs): https://docs.midjourney.com/hc/en-us/articles/32023408776205-Prompt-Basics
+
+<!-- auto-expanded-20261217 -->
