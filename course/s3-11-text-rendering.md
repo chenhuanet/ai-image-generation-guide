@@ -6,29 +6,35 @@ order: 11
 title_zh: 画面里的文字：标题、海报与招牌
 title_en: 'Text in the Image: Titles, Posters and Signage'
 dek_zh: 让 AI 把字写对：字数少、加引号、说清字体与位置；把长文案留给后期排版。
-dek_en: 'Getting AI to spell it right: fewer characters, quotation marks, clear font and placement — and leave long copy to later layout work.'
+dek_en: 'Getting AI to spell it right: fewer characters, quotation marks, clear font and placement — and leave long copy to
+  later layout work.'
 objectives_zh:
-  - 说出让模型「写对字」的四条具体做法：加引号、控制字数、说明字体、指定位置
-  - 用一条提示词生成含 2–4 个字的标题或招牌，并逐字核对
-  - 判断哪些文字任务不该交给模型（长文案、小字、密集排版）
+- 说出让模型「写对字」的四条具体做法：加引号、控制字数、说明字体、指定位置
+- 用一条提示词生成含 2–4 个字的标题或招牌，并逐字核对
+- 判断哪些文字任务不该交给模型（长文案、小字、密集排版）
 objectives_en:
-  - State four concrete ways to get text right: quote it, limit length, name the font, specify position
-  - Generate a 2–4 character title or sign from one prompt and check it character by character
-  - Judge which text jobs should not go to the model (long copy, small print, dense layout)
+- State four concrete ways to get text right: quote it, limit length, name the font, specify position
+- Generate a 2–4 character title or sign from one prompt and check it character by character
+- Judge which text jobs should not go to the model (long copy, small print, dense layout)
 practice_zh:
-  - 写一条海报提示词，包含 2–4 个字的标题并指定字体、颜色、位置；出 2 张图，逐字核对文字正确率，记录错在哪里、下一轮怎么改。
+- 写一条海报提示词，包含 2–4 个字的标题并指定字体、颜色、位置；出 2 张图，逐字核对文字正确率，记录错在哪里、下一轮怎么改。
 practice_en:
-  - Write a poster prompt with a 2–4 character title, font, colour and position; generate two images, check character accuracy, and note what went wrong and how to fix it next round.
+- Write a poster prompt with a 2–4 character title, font, colour and position; generate two images, check character accuracy,
+  and note what went wrong and how to fix it next round.
 checklist_zh:
-  - 我的提示词里文字被引号括起来，且不超过 4 个字
-  - 我写明了字体风格、颜色与放在画面的哪个位置
-  - 我逐字核对了成图，并能说出文字出错时的三种补救办法
+- 我的提示词里文字被引号括起来，且不超过 4 个字
+- 我写明了字体风格、颜色与放在画面的哪个位置
+- 我逐字核对了成图，并能说出文字出错时的三种补救办法
 checklist_en:
-  - The text in my prompt is quoted and no longer than four characters
-  - I stated font style, colour and where it sits in the frame
-  - I checked the image character by character and can name three fixes when text fails
-entries: [text-rendering, prompt-grammar, style-words]
-prereq: [s3-10-platform-parameters]
+- The text in my prompt is quoted and no longer than four characters
+- I stated font style, colour and where it sits in the frame
+- I checked the image character by character and can name three fixes when text fails
+entries:
+- text-rendering
+- prompt-grammar
+- style-words
+prereq:
+- s3-10-platform-parameters
 image: /assets/diagrams/ai-course-text-rendering.svg
 image_alt_zh: 画面文字渲染要点与出错补救示意图
 image_alt_en: Diagram of key points for text rendering in images and fixes
@@ -36,9 +42,11 @@ image_credit_zh: 尘画自制示意图
 image_credit_en: Original diagram by Chenhua
 date: '2026-12-16'
 license: CC BY 4.0
-license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 ---
+
+
 
 ## 中文
 
@@ -126,7 +134,7 @@ Prerequisite: 3-10 "Platform parameters". Prepare your main platform and a poste
 ### Core explanation
 **Four ways to make text more accurate:**
 
-1. **Put the exact text in quotation marks.** Write: "centred at the bottom the words 「山间咖啡」 appear" — not "a sign that says mountain coffee". Quotes tell the model this is text to reproduce literally.
+1. **Put the exact text in quotation marks.** Write: "centred at the bottom the words "Mountain Coffee" appear" — not "a sign that says mountain coffee". Quotes tell the model this is text to reproduce literally.
 2. **Fewer characters are steadier.** Two to four characters (or one or two English words) is the stable zone. Beyond eight Chinese characters or a long sentence, error rates climb steeply.
 3. **State font, colour and position.** "Bold sans-serif", "handwritten brush lettering", "retro serif"; "white text", "gold text"; "upper third, centred", "printed on the signboard".
 4. **Only one text element per image.** A title + subtitle + body copy + logo on one image tends to scramble everything. For multiple text blocks, generate the main title only and lay out the rest later (Stage 4 or a design tool).
@@ -135,7 +143,7 @@ Prerequisite: 3-10 "Platform parameters". Prepare your main platform and a poste
 
 `[scene description]..., [position] reads "[text]", [font style], [colour], clear complete letterforms, correct spelling`
 
-Example: "A minimalist coffee shop poster, dark green background, a latte in the centre, at the upper centre the words 「山间咖啡」 appear, white bold sans-serif, clear complete letterforms."
+Example: "A minimalist coffee shop poster, dark green background, a latte in the centre, at the upper centre the words "Mountain Coffee" appear, white bold sans-serif, clear complete letterforms."
 
 **3. Platform differences.**
 - Text-optimised models (Ideogram, GPT Image, Nano Banana and similar): longer strings can be tried, still verify.
@@ -148,8 +156,8 @@ Example: "A minimalist coffee shop poster, dark green background, a latte in the
 3. Switch to a text-capable model, or generate a text-free base and add lettering with a design tool or inpainting.
 
 ### Steps / example
-1. Choose a poster theme with one title of two to four characters, e.g. 「秋日市集」(autumn market).
-2. Write the prompt: four layers + "at the upper centre the words 「秋日市集」 appear, warm orange handwritten style, clear complete letterforms".
+1. Choose a poster theme with one title of two to four characters, e.g. "Autumn Market".
+2. Write the prompt: four layers + "at the upper centre the words \"Autumn Market\" appear, warm orange handwritten style, clear complete letterforms".
 3. Generate two images and check character by character: all four right? font, colour, position as asked?
 4. If wrong, try one repair in order: shorten → adjust quotes/position → switch model or add lettering later.
 5. Record: platform / text / accuracy out of two / error type / next fix.

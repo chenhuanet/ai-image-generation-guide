@@ -8,35 +8,44 @@ title_en: 'What AI Image Generation Is: Capabilities and Common Uses'
 dek_zh: 用一张图讲清 AI 画图能做什么、不擅长什么，并给出这门课的学习地图。
 dek_en: One image that explains what AI image generation can and cannot do, plus the map of this course.
 objectives_zh:
-  - 说清 AI 画图是什么，以及它和「搜索现成图片」的根本区别
-  - 分清文生图、图生图、局部重绘、扩图、放大、风格迁移六种常见能力
-  - 知道这门课九个阶段的学习顺序与先修关系
+- 说清 AI 画图是什么，以及它和「搜索现成图片」的根本区别
+- 分清文生图、图生图、局部重绘、扩图、放大、风格迁移六种常见能力
+- 知道这门课九个阶段的学习顺序与先修关系
 objectives_en:
-  - Explain what AI image generation is and how it differs from searching for a ready-made photo
-  - Tell apart six common capabilities: text-to-image, img2img, inpainting, outpainting, upscaling, style transfer
-  - Know the order and prerequisites of the nine course stages
+- Explain what AI image generation is and how it differs from searching for a ready-made photo
+- Tell apart six common capabilities: text-to-image, img2img, inpainting, outpainting, upscaling, style transfer
+- Know the order and prerequisites of the nine course stages
 practice_zh:
-  - 找一张你最近生成的 AI 图，对照六种能力，判断它主要属于哪一类，再想一个它属于另一类的改法。
+- 找一张你最近生成的 AI 图，对照六种能力，判断它主要属于哪一类，再想一个它属于另一类的改法。
 practice_en:
-  - Pick an AI image you generated recently, judge which of the six capabilities it mainly belongs to, and think of one way to make it belong to another.
+- Pick an AI image you generated recently, judge which of the six capabilities it mainly belongs to, and think of one way
+  to make it belong to another.
 checklist_zh:
-  - 能用一句话向别人解释 AI 画图与搜索现成图片的区别
-  - 六种能力（文生图/图生图/局部重绘/扩图/放大/风格迁移）能各说出一个典型用途
-  - 能说出自己当前处在第几阶段、下一阶段是什么
+- 能用一句话向别人解释 AI 画图与搜索现成图片的区别
+- 六种能力（文生图/图生图/局部重绘/扩图/放大/风格迁移）能各说出一个典型用途
+- 能说出自己当前处在第几阶段、下一阶段是什么
 checklist_en:
-  - Can explain in one sentence how AI image generation differs from searching for a ready-made photo
-  - Can name one typical use for each of the six capabilities
-  - Can say which stage you are on and what the next stage is
-entries: [diffusion-model, img2img, inpainting, outpainting, upscaling, style-transfer]
+- Can explain in one sentence how AI image generation differs from searching for a ready-made photo
+- Can name one typical use for each of the six capabilities
+- Can say which stage you are on and what the next stage is
+entries:
+- diffusion-model
+- img2img
+- inpainting
+- outpainting
+- upscaling
+- style-transfer
 image: /assets/diagrams/ai-course-what-is-ai-image.svg
 image_alt_zh: 六种常见 AI 画图能力的示意图
 image_alt_en: Diagram of six common AI image capabilities
 image_credit_zh: 尘画自制示意图
 date: '2026-12-15'
 license: CC BY 4.0
-license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 ---
+
+
 
 ## 中文
 
@@ -141,3 +150,4 @@ Pick an AI image you generated recently (or generate one on any web platform), j
 - This lesson is a course overview; capability names follow the common feature names used by platforms. For platform differences see stage 2 and the cross-platform entries.
 
 <!-- auto-expanded-20261217 -->
+- Site entries "Natural-language prompts" and style/parameter pages (Grade B, method notes): /en/prompt/natural-language-prompts.html

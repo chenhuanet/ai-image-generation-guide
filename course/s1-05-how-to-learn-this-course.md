@@ -8,35 +8,41 @@ title_en: 'How to Learn This Course: Map, Practice Method and Terminology'
 dek_zh: 给出九阶段地图、三条学习习惯与术语词典的用法，并做第 1 阶段自检。
 dek_en: The nine-stage map, three study habits, how to use the glossary, and the stage-1 self-check.
 objectives_zh:
-  - 记住九阶段的学习顺序与每阶段的目标
-  - 内化三条学习习惯（每课必做练习、自检不过不前进、词条当字典不当教材）
-  - 会用术语词典快速查概念
+- 记住九阶段的学习顺序与每阶段的目标
+- 内化三条学习习惯（每课必做练习、自检不过不前进、词条当字典不当教材）
+- 会用术语词典快速查概念
 objectives_en:
-  - Remember the order and goal of the nine stages
-  - Internalise three study habits (do every practice, no advance without self-check, use entries as a dictionary not a textbook)
-  - Use the glossary to look up concepts quickly
+- Remember the order and goal of the nine stages
+- Internalise three study habits (do every practice, no advance without self-check, use entries as a dictionary not a textbook)
+- Use the glossary to look up concepts quickly
 practice_zh:
-  - 对照九阶段地图，写下你现在的起点（第几阶段、哪几课已学）和三个月内的目标阶段。
+- 对照九阶段地图，写下你现在的起点（第几阶段、哪几课已学）和三个月内的目标阶段。
 practice_en:
-  - Against the nine-stage map, write your current starting point (which stage, which lessons done) and the stage you aim to reach within three months.
+- Against the nine-stage map, write your current starting point (which stage, which lessons done) and the stage you aim to
+  reach within three months.
 checklist_zh:
-  - 能按顺序背出九阶段的名称
-  - 能说出三条学习习惯各自解决什么问题
-  - 第 1 阶段自检全部通过
+- 能按顺序背出九阶段的名称
+- 能说出三条学习习惯各自解决什么问题
+- 第 1 阶段自检全部通过
 checklist_en:
-  - Can recite the nine stage names in order
-  - Can say what problem each of the three study habits solves
-  - All stage-1 self-checks pass
-entries: [glossary, diffusion-model, cfg]
+- Can recite the nine stage names in order
+- Can say what problem each of the three study habits solves
+- All stage-1 self-checks pass
+entries:
+- glossary
+- diffusion-model
+- cfg
 image: /assets/diagrams/ai-course-study-map.svg
 image_alt_zh: 九阶段学习地图示意图
 image_alt_en: Diagram of the nine-stage learning map
 image_credit_zh: 尘画自制示意图
 date: '2026-12-15'
 license: CC BY 4.0
-license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 ---
+
+
 
 ## 中文
 
@@ -159,3 +165,4 @@ Against the nine-stage map, write your current starting point (which stage, whic
 - This lesson is a course overview; the nine-stage structure and batch division follow the course plan document.
 
 <!-- auto-expanded-20261217 -->
+- Site entries "Natural-language prompts" and style/parameter pages (Grade B, method notes): /en/prompt/natural-language-prompts.html

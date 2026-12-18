@@ -6,37 +6,45 @@ order: 3
 title_zh: 模型听得懂什么：提示词、条件、引导与负面词
 title_en: 'What Models Understand: Prompts, Conditions, Guidance and Negative Words'
 dek_zh: 讲清提示词如何影响画面、条件注入是什么、引导强度在拧什么旋钮、负面词为何时有时无。
-dek_en: How prompts affect the picture, what condition injection is, what the guidance knob does, and why negative words sometimes work and sometimes do not.
+dek_en: How prompts affect the picture, what condition injection is, what the guidance knob does, and why negative words sometimes
+  work and sometimes do not.
 objectives_zh:
-  - 说清提示词是通过什么机制影响画面的（条件注入）
-  - 用「多听提示词 vs 自由发挥」解释引导强度（CFG）在拧什么旋钮
-  - 解释负面提示词什么时候有效、什么时候无效
+- 说清提示词是通过什么机制影响画面的（条件注入）
+- 用「多听提示词 vs 自由发挥」解释引导强度（CFG）在拧什么旋钮
+- 解释负面提示词什么时候有效、什么时候无效
 objectives_en:
-  - Explain how prompts influence the picture (condition injection)
-  - Explain what the guidance knob (CFG) does as "follow the prompt vs create freely"
-  - Explain when negative prompts work and when they do not
+- Explain how prompts influence the picture (condition injection)
+- Explain what the guidance knob (CFG) does as "follow the prompt vs create freely"
+- Explain when negative prompts work and when they do not
 practice_zh:
-  - 写一段 40 字以内的提示词，并标注它分别作用于「内容」和「风格」两层；再想一个会被负面词排除掉的元素。
+- 写一段 40 字以内的提示词，并标注它分别作用于「内容」和「风格」两层；再想一个会被负面词排除掉的元素。
 practice_en:
-  - Write a prompt under 40 words and mark which parts act on "content" and which on "style"; then name one element a negative prompt could exclude.
+- Write a prompt under 40 words and mark which parts act on "content" and which on "style"; then name one element a negative
+  prompt could exclude.
 checklist_zh:
-  - 能用一个比喻说清「条件注入」是提示词进入画面的入口
-  - 能解释为什么引导强度越高画面越贴提示词、但越容易失真
-  - 能说出负面词在什么模型/平台上可能无效
+- 能用一个比喻说清「条件注入」是提示词进入画面的入口
+- 能解释为什么引导强度越高画面越贴提示词、但越容易失真
+- 能说出负面词在什么模型/平台上可能无效
 checklist_en:
-  - Can use an analogy to explain condition injection as the prompt's entry point
-  - Can explain why higher guidance follows the prompt better but distorts more easily
-  - Can say on which models/platforms negative prompts may not work
-entries: [cfg, negative-prompt, prompt-grammar, text-encoder]
+- Can use an analogy to explain condition injection as the prompt's entry point
+- Can explain why higher guidance follows the prompt better but distorts more easily
+- Can say on which models/platforms negative prompts may not work
+entries:
+- cfg
+- negative-prompt
+- prompt-grammar
+- text-encoder
 image: /assets/diagrams/ai-course-what-models-understand.svg
 image_alt_zh: 提示词影响画面的条件注入示意图
 image_alt_en: Diagram of condition injection from prompt to picture
 image_credit_zh: 尘画自制示意图
 date: '2026-12-15'
 license: CC BY 4.0
-license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 ---
+
+
 
 ## 中文
 
@@ -131,3 +139,4 @@ Write a prompt under 40 words, mark which parts act on "content" and which on "s
 - Guidance mechanism: the classifier-free guidance work by Ho and Salimans; text encoding and condition injection: the CLIP-class text-image alignment model line.
 
 <!-- auto-expanded-20261217 -->
+- Site entries "Natural-language prompts" and style/parameter pages (Grade B, method notes): /en/prompt/natural-language-prompts.html

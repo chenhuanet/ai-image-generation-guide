@@ -133,7 +133,7 @@ Prerequisite: 3-8 "Weights and syntax". Prepare one four-layer prompt from 3-1 t
 **2. Chinese prompts: fit and limits.** Domestic platforms support Chinese natively; "new Chinese-style tea room, Ming-style round-back chair, afternoon window light" usually works directly. Feeding Chinese into an English-base model (some SD models) can be unpredictable; translate to English or use the platform's built-in Chinese optimisation.
 
 **3. Two bad habits:**
-1. **Mixing Chinese with English tags**: "一只 cat，wearing 汉服，on the 屋顶". Unknown mixed tokens act as noise. Use one language throughout, or convert the English tags fully.
+1. **Mixing Chinese with English tags**: a prompt such as "a cat (in Chinese), wearing hanfu, on the rooftop (in English)" mixes languages mid-sentence. Unknown mixed tokens act as noise. Use one language throughout, or convert the English tags fully.
 2. **Stuffing twenty tags into a sentence**: "a cat, cute, moe, 4K, masterpiece, best quality, trending on artstation...". Quality words do little for modern models and crowd out description.
 
 **4. The four-layer structure works in all three.** Natural language: four layers as full sentences. Tags: group as subject tags, setting tags, style tags, lens/light tags, restrained quality tags. Chinese: four Chinese layers. They are isomorphic; switching style does not change structure.
@@ -143,7 +143,7 @@ Theme: "a bus stop after rain".
 
 - **Natural language**: After the rain, a bus stop on a quiet street, wet pavement with reflections, a person in a dark coat standing by the sign, overcast diffuse cool light, 35mm documentary photography, eye-level medium shot.
 - **Tag style**: 1person, dark coat, bus stop, wet pavement, reflection, after rain, overcast, soft cool light, 35mm, documentary photo, eye-level, medium shot
-- **Chinese**: 雨后的安静街道，一个公交站，湿润的地面有倒影，一位穿深色外套的人站在站牌旁，阴天柔和的冷光，35mm 纪实摄影，平视中景。
+- **Chinese**: the same four-layer scene written as a single Chinese paragraph: a quiet street after rain, a bus stop, reflections on wet pavement, a person in a dark coat by the sign, soft cool overcast light, 35mm documentary photography, eye-level medium shot.
 
 1. Submit all three on your main platform, one image each.
 2. Compare: subject fidelity (who, what coat)? setting (wet reflections)? light (overcast cool)? style (documentary feel)?

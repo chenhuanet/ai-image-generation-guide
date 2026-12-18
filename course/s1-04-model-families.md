@@ -6,37 +6,46 @@ order: 4
 title_zh: 模型家族与形态：四大家族、两种路线
 title_en: 'Model Families and Forms: Four Camps, Two Routes'
 dek_zh: 用一句话定位 SD 系、Flux 系、闭源服务、国产模型，并分清开源/闭源、网页/本地两种路线。
-dek_en: Position the SD, Flux, closed-service and domestic camps in one line each, and tell apart open vs closed and web vs local routes.
+dek_en: Position the SD, Flux, closed-service and domestic camps in one line each, and tell apart open vs closed and web vs
+  local routes.
 objectives_zh:
-  - 用一句话分别定位 SD 系、Flux 系、闭源服务、国产模型四大阵营
-  - 说清开源/闭源、网页/本地两条路线各自适合谁
-  - 知道 U-Net 与 DiT 两种主干的直观差别（不要求懂数学）
+- 用一句话分别定位 SD 系、Flux 系、闭源服务、国产模型四大阵营
+- 说清开源/闭源、网页/本地两条路线各自适合谁
+- 知道 U-Net 与 DiT 两种主干的直观差别（不要求懂数学）
 objectives_en:
-  - Position the SD, Flux, closed-service and domestic camps in one line each
-  - Explain who open vs closed and web vs local routes suit
-  - Know the intuitive difference between U-Net and DiT backbones (no math required)
+- Position the SD, Flux, closed-service and domestic camps in one line each
+- Explain who open vs closed and web vs local routes suit
+- Know the intuitive difference between U-Net and DiT backbones (no math required)
 practice_zh:
-  - 给你最常见的一个用途（例如「做一张带中文标题的海报」），从四大阵营里各挑一个候选，写出理由。
+- 给你最常见的一个用途（例如「做一张带中文标题的海报」），从四大阵营里各挑一个候选，写出理由。
 practice_en:
-  - For your most common use (say, "a poster with a Chinese headline"), pick one candidate from each of the four camps and justify each.
+- For your most common use (say, "a poster with a Chinese headline"), pick one candidate from each of the four camps and justify
+  each.
 checklist_zh:
-  - 能各用一句话说出四大阵营的定位与一个强项
-  - 能解释「开源/闭源」「网页/本地」两条路线的取舍
-  - 能说出 U-Net 与 DiT 各一个直观差别
+- 能各用一句话说出四大阵营的定位与一个强项
+- 能解释「开源/闭源」「网页/本地」两条路线的取舍
+- 能说出 U-Net 与 DiT 各一个直观差别
 checklist_en:
-  - Can give each camp a one-line position and one strength
-  - Can explain the open/closed and web/local trade-offs
-  - Can name one intuitive difference between U-Net and DiT
-entries: [sd-family, flux-family, closed-api-models, domestic-models, unet-vs-dit]
+- Can give each camp a one-line position and one strength
+- Can explain the open/closed and web/local trade-offs
+- Can name one intuitive difference between U-Net and DiT
+entries:
+- sd-family
+- flux-family
+- closed-api-models
+- domestic-models
+- unet-vs-dit
 image: /assets/diagrams/ai-course-model-families.svg
 image_alt_zh: 四大模型阵营与两条路线示意图
 image_alt_en: Diagram of four model camps and two routes
 image_credit_zh: 尘画自制示意图
 date: '2026-12-15'
 license: CC BY 4.0
-license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 ---
+
+
 
 ## 中文
 
@@ -145,3 +154,4 @@ For your most common use (say, "a poster with a Chinese headline"), pick one can
 - Camp divisions follow official release notes and model cards; architecture differences see the "unet-vs-dit" entry and lesson 5-2.
 
 <!-- auto-expanded-20261217 -->
+- Site entries "Natural-language prompts" and style/parameter pages (Grade B, method notes): /en/prompt/natural-language-prompts.html

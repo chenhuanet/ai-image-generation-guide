@@ -8,35 +8,43 @@ title_en: 'How One Image Is Made: Diffusion, Denoising and Latent Space'
 dek_zh: 用「从噪声里显影」一条主线，讲清扩散模型、去噪、潜空间与文本编码器各自在干什么。
 dek_en: One storyline — developing from noise — explains diffusion, denoising, latent space and the text encoder.
 objectives_zh:
-  - 用「去噪显影」讲清扩散模型生成一张图的基本过程
-  - 说清潜空间为什么省算力，以及 VAE 负责什么
-  - 说清文本编码器负责什么，提示词是怎么被模型「听懂」的
+- 用「去噪显影」讲清扩散模型生成一张图的基本过程
+- 说清潜空间为什么省算力，以及 VAE 负责什么
+- 说清文本编码器负责什么，提示词是怎么被模型「听懂」的
 objectives_en:
-  - Explain the basic diffusion process with the "denoising and developing" storyline
-  - Explain why latent space saves compute and what the VAE does
-  - Explain what the text encoder does and how a prompt is "understood"
+- Explain the basic diffusion process with the "denoising and developing" storyline
+- Explain why latent space saves compute and what the VAE does
+- Explain what the text encoder does and how a prompt is "understood"
 practice_zh:
-  - 用「噪声→逐步去噪→显影成图」写一段不超过 80 字的口语解释，讲给一个完全没学过的人听。
+- 用「噪声→逐步去噪→显影成图」写一段不超过 80 字的口语解释，讲给一个完全没学过的人听。
 practice_en:
-  - Write an under-80-word spoken explanation of "noise → gradual denoising → developed image" for someone who has never studied this.
+- Write an under-80-word spoken explanation of "noise → gradual denoising → developed image" for someone who has never studied
+  this.
 checklist_zh:
-  - 能不看资料说出扩散模型生成图的三个关键角色：文本编码器、去噪网络、VAE 解码
-  - 能解释「潜空间」解决了什么问题（算力/速度）
-  - 能解释为什么同一段提示词换个模型会出不同的图
+- 能不看资料说出扩散模型生成图的三个关键角色：文本编码器、去噪网络、VAE 解码
+- 能解释「潜空间」解决了什么问题（算力/速度）
+- 能解释为什么同一段提示词换个模型会出不同的图
 checklist_en:
-  - Can name the three key roles without notes: text encoder, denoising network, VAE decoder
-  - Can explain what problem latent space solves (compute / speed)
-  - Can explain why the same prompt on a different model gives a different image
-entries: [denoising, latent-space, vae, text-encoder, diffusion-model]
+- Can name the three key roles without notes: text encoder, denoising network, VAE decoder
+- Can explain what problem latent space solves (compute / speed)
+- Can explain why the same prompt on a different model gives a different image
+entries:
+- denoising
+- latent-space
+- vae
+- text-encoder
+- diffusion-model
 image: /assets/diagrams/ai-course-how-an-image-is-made.svg
 image_alt_zh: 扩散模型生成流程示意图
 image_alt_en: Diagram of the diffusion generation pipeline
 image_credit_zh: 尘画自制示意图
 date: '2026-12-15'
 license: CC BY 4.0
-license_url: "https://creativecommons.org/licenses/by/4.0/"
+license_url: https://creativecommons.org/licenses/by/4.0/
 commercial_ok: true
 ---
+
+
 
 ## 中文
 
@@ -145,3 +153,4 @@ Write an under-80-word spoken explanation of "noise → gradual denoising → de
 - Denoising and diffusion: the DDPM line of work by Ho et al.; latent diffusion: the latent diffusion model work by Rombach et al.; text encoder: CLIP-class text-image alignment models.
 
 <!-- auto-expanded-20261217 -->
+- Site entries "Natural-language prompts" and style/parameter pages (Grade B, method notes): /en/prompt/natural-language-prompts.html
